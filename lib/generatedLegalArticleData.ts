@@ -710,6 +710,50 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
   },
   {
     "id": "post-215",
+    "slug": "bosanma-davasinda-tanik-beyaninin-hukuki-boyutu-ve-sureci",
+    "title": "Boşanma Davasında Tanık Beyanı Nasıl Değerlendirilir ve Haklar Nelerdir?",
+    "excerpt": "Boşanma davalarında iddiaların kanıtlanmasında tanık beyanları büyük rol oynar. Hâkimin tanık ifadelerini değerlendirirken göz önünde bulundurduğu kriterleri ve yasal süreci bu rehberde bulabilirsiniz.",
+    "type": "rehber",
+    "categorySlug": "rehber",
+    "featured": false,
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "imageAlt": "Mahkeme salonunda duruşma esnasında ifade veren bir tanığı veya hukuki dosya incelemesini simgeleyen profesyonel ölçekli görsel.",
+    "seo": {
+      "metaTitle": "Boşanma Davasında Tanık Beyanı Nasıl Değerlendirilir?",
+      "metaDescription": "Boşanma davalarında tanık beyanının hukuki değeri, mahkemedeki önemi ve tanıklık sürecine dair bilinmesi gereken temel esaslar bu rehberde.",
+      "focusKeyword": "boşanma davasında tanık beyanı",
+      "secondaryKeywords": [
+        "tanık ifadelerinin ispat gücü",
+        "boşanma davası tanık şartları",
+        "mahkemede tanık beyanı değerlendirmesi"
+      ]
+    },
+    "faq": [
+      {
+        "question": "Boşanma davasında herkes tanık olabilir mi?",
+        "answer": "Hukuken ayırt etme gücüne sahip ve olayı bizzat algılayabilecek durumdaki herkes tanık olarak dinlenebilir. Ancak kanunen tanıklıktan çekinme hakkı bulunan kişiler bazı durumlarda tanıklık yapmayabilir."
+      },
+      {
+        "question": "Hangi konular tanık beyanıyla ispatlanabilir?",
+        "answer": "Evlilik birliğinin temelden sarsılmasına yol açan olaylar, tarafların kusur durumları, ortak hayatın çekilmez hâle geldiğini gösteren somut olaylar tanık beyanlarıyla ispatlanabilir."
+      },
+      {
+        "question": "Duyuma dayalı (ifaen duyulan) tanık beyanları geçerli midir?",
+        "answer": "Hâkim, doğrudan kendi duyduğu veya yaşadığı olayları aktaran tanıkların beyanlarına daha yüksek itibar eder. Sadece başkasından duyulan (görgüye dayanmayan) beyanlar tek başına güçlü bir ispat aracı olarak kabul görmeyebilir."
+      },
+      {
+        "question": "Tanık mahkemeye gelmezse ne olur?",
+        "answer": "Usulüne uygun şekilde çağrıldığı hâlde mazeretsiz olarak duruşmaya gelmeyen tanıklar hakkında zorla getirilme kararı verilebilir veya disiplin para cezası uygulanabilir."
+      },
+      {
+        "question": "Tanık beyanlarının güvenilirliği nasıl denetlenir?",
+        "answer": "Duruşma sırasında tanıklara sorular yöneltilebilir, beyanlar kendi içinde tutarlılık açısından incelenir ve diğer delillerle desteklenip desteklenmediğine hâkim tarafından karar verilir."
+      }
+    ]
+  },
+  {
+    "id": "post-216",
     "slug": "bosanma-davasinda-tanik-beyaninin-onemi",
     "title": "Boşanma Davasında Tanık Beyanının Önemi ve Hukuki Değeri",
     "excerpt": "Boşanma davalarında tanık beyanları, iddiaların ispatında kritik bir rol oynar. Bu rehber, tanıkların kimler olabileceğini, beyanlarının nasıl değerlendirildiğini ve hukuki sürecin işleyişini açıklamaktadır.",
@@ -757,7 +801,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-216",
+    "id": "post-217",
     "slug": "bosanma-davasinda-telefon-kayitlari-delil-degeri-gizlilik",
     "title": "Boşanma Davasında Telefon Kayıtları: Delil Değeri ve Gizlilik",
     "excerpt": "Boşanma davalarında telefon kayıtları, evlilik birliğinin temelden sarsıldığını ispatlamak için önemli bir delil aracı olabilir. Ancak bu kayıtların hukuka uygun yollarla elde edilmesi ve özel hayatın gizliliği ilkesine riayet edilmesi büyük önem taşır. Bu analiz, telefon kayıtlarının delil niteliğini ve yargıdaki kabul şartlarını ele almaktadır.",
@@ -811,7 +855,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-217",
+    "id": "post-218",
     "slug": "bosanma-davasinda-telefon-kayitlari-delil-durumu",
     "title": "Boşanma Davalarında Telefon Kayıtları: Delil Niteliği ve Yargıtay Yaklaşımı",
     "excerpt": "Boşanma davalarında telefon kayıtları önemli bir delil kaynağı olabilir. Ancak bu kayıtların hukuka uygun yollarla elde edilmesi ve delil niteliği taşıması büyük önem taşır. Yargıtay'ın güncel içtihatları ışığında konuyu detaylıca inceliyoruz.",
@@ -856,7 +900,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-218",
+    "id": "post-219",
     "slug": "bosanma-davasinda-telefon-kayitlari-delil-kabul-edilir-mi",
     "title": "Boşanma Davasında Telefon Kayıtları Delil Kabul Edilir mi?",
     "excerpt": "Boşanma davalarında taraflar arasındaki iletişimin delil niteliği taşıyıp taşımadığı sıkça merak edilir. Telefon kayıtları, ses kayıtları veya mesajlaşmaların hukuki geçerliliği ve hangi şartlarda delil olarak kabul edileceği büyük önem taşımaktadır. Bu yazımızda, Yargıtay içtihatları doğrultusunda konuyu detaylıca ele alıyoruz.",
@@ -906,7 +950,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-219",
+    "id": "post-220",
     "slug": "bosanma-davasinda-telefon-kayitlari-delil-niteligi",
     "title": "Boşanma Davasında Telefon Kayıtları Delil Olarak Kullanılabilir Mi?",
     "excerpt": "Boşanma davalarında telefon kayıtları, aldatma veya şiddet gibi iddiaların ispatında önemli bir rol oynayabilir. Ancak bu kayıtların hukuka uygun yollarla elde edilmesi ve özel hayatın gizliliği ilkesine aykırı olmaması büyük önem taşır. Yargıtay'ın bu konudaki güncel içtihatları, delillerin kabul edilebilirliğini belirlemede yol göstericidir.",
@@ -955,7 +999,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-220",
+    "id": "post-221",
     "slug": "bosanma-davasinda-telefon-kayitlari-delil-olarak-kullanimi",
     "title": "Boşanma Davasında Telefon Kayıtlarının Delil Niteliği ve Hukuki Değeri",
     "excerpt": "Boşanma davalarında telefon kayıtları, evlilik birliğinin temelden sarsıldığını ispatlamak için önemli delillerden biri olabilir. Ancak bu kayıtların hukuka uygun yollarla elde edilmesi ve mahkeme tarafından değerlendirilmesi büyük önem taşır. Bu analiz, telefon kayıtlarının delil niteliğini ve hukuki geçerliliğini ele almaktadır.",
@@ -1004,7 +1048,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-221",
+    "id": "post-222",
     "slug": "bosanma-davasinda-telefon-kayitlari-ispat-gucu-kosullari",
     "title": "Boşanma Davasında Telefon Kayıtları: İspat Gücü ve Hukuki Koşulları",
     "excerpt": "Boşanma davalarında telefon kayıtları, tarafların iddialarını desteklemek veya çürütmek için önemli bir delil aracı olabilir. Ancak bu kayıtların hukuka uygun yollarla elde edilmesi ve mahkeme tarafından delil olarak kabul edilmesi belirli şartlara tabidir. Bu analiz, telefon kayıtlarının boşanma davalarındaki ispat gücünü ve hukuki kullanım koşullarını ele almaktadır.",
@@ -1049,7 +1093,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-222",
+    "id": "post-223",
     "slug": "bosanma-davasinda-telefon-kayitlarinin-delil-degeri-ve-sinirlari",
     "title": "Boşanma Davasında Telefon Kayıtları: Delil Değeri ve Hukuki Sınırları",
     "excerpt": "Boşanma davalarında taraflar arasındaki iletişimi gösteren telefon kayıtları, önemli bir delil aracı olarak görülebilir. Ancak bu kayıtların hukuka uygun yollarla elde edilmesi ve delil niteliği taşıması için belirli şartların sağlanması gerekmektedir. Bu yazımızda, telefon kayıtlarının boşanma davalarındaki delil değerini ve hukuki sınırlarını detaylıca inceleyeceğiz.",
@@ -1098,7 +1142,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-223",
+    "id": "post-224",
     "slug": "bosanma-davasinda-telefon-kayitlarinin-delil-olarak-hukuki-degerlendirmesi",
     "title": "Boşanma Davasında Telefon Kayıtlarının Delil Olarak Hukuki Değerlendirmesi",
     "excerpt": "Boşanma davalarında telefon kayıtları, evlilik birliğinin temelden sarsıldığını veya kusurlu davranışları ispatlamak amacıyla sıklıkla gündeme gelmektedir. Ancak bu kayıtların hukuken geçerli bir delil olarak kabul edilmesi belirli şartlara bağlıdır. Özel hayatın gizliliği ilkesi ve delillerin hukuka uygun yollarla elde edilmesi bu konuda büyük önem taşır.",
@@ -1147,7 +1191,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-224",
+    "id": "post-225",
     "slug": "bosanma-davasinda-telefon-kayitlarinin-delil-olarak-incelenmesi",
     "title": "Boşanma Davasında Telefon Kayıtları: Delil Olarak Değerlendirme ve Sınırlar",
     "excerpt": "Boşanma davalarında telefon kayıtları, önemli bir delil aracı olabilir ancak hukuki geçerliliği belirli şartlara bağlıdır. Bu kayıtların özel hayatın gizliliği ilkesiyle çelişmeden nasıl değerlendirildiğini keşfedin. Mahkemelerin bu tür delillere yaklaşımını ve ispat gücünü detaylıca inceledik.",
@@ -1196,7 +1240,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-225",
+    "id": "post-226",
     "slug": "bosanma-davasinda-telefon-kayitlarinin-delil-vasfi-ve-sartlari",
     "title": "Boşanma Davasında Telefon Kayıtları: Delil Niteliği ve Hukuki Şartları",
     "excerpt": "Boşanma davalarında telefon kayıtlarının delil olarak sunulması sıkça karşılaşılan bir durumdur. Ancak bu tür kayıtların hukuki geçerliliği, elde ediliş yöntemine ve içeriğine göre değişiklik gösterir. Türk Medeni Kanunu ve Yargıtay içtihatları ışığında, telefon kayıtlarının boşanma davasındaki ispat gücünü ve sınırlarını ele alıyoruz.",
@@ -1246,7 +1290,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-226",
+    "id": "post-227",
     "slug": "bosanma-davasinda-telefon-kayitlarinin-hukuki-analizi",
     "title": "Boşanma Davasında Telefon Kayıtları: Delil Niteliği ve Yargıtay Yaklaşımı",
     "excerpt": "Boşanma davalarında telefon kayıtlarının delil olarak sunulması sıkça karşılaşılan bir durumdur. Bu analizde, telefon kayıtlarının hukuki niteliğini, hangi durumlarda delil olarak kabul edildiğini ve Yargıtay'ın bu konudaki güncel içtihatlarını detaylıca ele alıyoruz.",
@@ -1295,7 +1339,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-227",
+    "id": "post-228",
     "slug": "bosanmada-kusur-nedir",
     "title": "Boşanmada Kusur Kavramı: Hukuki Tanımı ve Sonuçları",
     "excerpt": "Boşanmada kusur, evlilik birliğini sona erdiren olaylarda eşlerden birinin ya da her ikisinin de rolünü ifade eder. Türk Medeni Kanunu'na göre kusur tespiti, boşanmanın hukuki sonuçlarını, özellikle maddi ve manevi tazminat ile nafaka yükümlülüklerini doğrudan etkiler.",
@@ -1348,7 +1392,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-228",
+    "id": "post-229",
     "slug": "bosanmada-maddi-manevi-tazminat-haklari-sureci",
     "title": "Boşanmada Maddi ve Manevi Tazminat Talepleri: Detaylı Analiz",
     "excerpt": "Boşanma davalarında maddi ve manevi tazminat, eşlerin evlilik birliğinin sona ermesiyle uğradıkları zararları telafi etmeyi amaçlar. Bu tazminatların talep edilme şartları ve hukuki süreçleri hakkında bilmeniz gerekenleri bu yazımızda bulabilirsiniz.",
@@ -1397,7 +1441,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-229",
+    "id": "post-230",
     "slug": "bosanmada-mal-paylasimi-2026-rehber",
     "title": "Boşanma Davasında Mal Paylaşımı Nasıl Yapılır? 2026 Güncel Rehber",
     "excerpt": "Boşanma davasında mal paylaşımı, eşlerin evlilik birliği içinde edindikleri malların tasfiyesini içerir. Edinilmiş mallara katılma rejimi çerçevesinde ev, araba, şirket hissesi ve ziynet gibi değerlerin yanı sıra kredi borçlarının da nasıl paylaştırılacağını bu rehberde bulabilirsiniz.",
@@ -1446,7 +1490,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-230",
+    "id": "post-231",
     "slug": "bosanmada-ziynet-alacagi-rehberi",
     "title": "Boşanmada Ziynet Alacağı: Haklar, Deliller ve Hukuki Süreç",
     "excerpt": "Boşanma sürecinde en çok merak edilen konulardan biri de ziynet eşyalarının kime ait olacağı ve nasıl talep edileceğidir. Bu rehber, ziynet alacağı davasının hukuki dayanaklarını, delil sunma süreçlerini ve haklarınızı detaylıca ele almaktadır.",
@@ -1495,7 +1539,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-231",
+    "id": "post-232",
     "slug": "bosanmadan-once-evin-satilmasi-mal-kacirma-sayilir-mi",
     "title": "Boşanmadan Önce Evin Satılması Mal Kaçırma Sayılır mı?",
     "excerpt": "Boşanma sürecinde eşlerden birinin evini satması, diğer eş tarafından \"mal kaçırma\" olarak nitelendirilebilir ve ciddi hukuki ihtilaflara yol açabilir. Bu rehberimizde, boşanma öncesi taşınmaz satışlarının hangi durumlarda mal kaçırma sayılacağını, hukuki yolları ve haklarınızı koruma yöntemlerini inceliyoruz.",
@@ -1542,7 +1586,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-232",
+    "id": "post-233",
     "slug": "burdan-ricky-gervais-hakkinda-suc-duyurusunda-bulunuyorum",
     "title": "Burdan Ricky Gervais Hakkında Suç Duyurusunda Bulunuyorum",
     "excerpt": "Yiğit Cilli'nin kaleminden: Ricky Gervais'in yıllardır süren mizahı, Deniz Göktaş örneğiyle yan yana konduğunda aslında mizah duygusuna yapılan hakareti tartışıyoruz.",
@@ -1568,7 +1612,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     "faq": []
   },
   {
-    "id": "post-233",
+    "id": "post-234",
     "slug": "cekismeli-bosanma-davasi-rehberi",
     "title": "Çekişmeli Boşanma Davası: Süreç, Şartlar ve Hukuki Adımlar",
     "excerpt": "Çekişmeli boşanma davası, eşlerin boşanma ve ferileri konusunda anlaşamadığı durumlarda açılan hukuki bir süreçtir. Bu dava türü, anlaşmalı boşanmaya göre daha uzun ve karmaşık olabilir, çünkü kusur tespiti, nafaka, velayet ve mal paylaşımı gibi konularda mahkeme kararı gerektirir.",
@@ -1617,7 +1661,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-234",
+    "id": "post-235",
     "slug": "cocugu-gostermeme-halinde-yapilacaklar",
     "title": "Çocuğu Göstermeme Durumunda Ne Yapılır? Hukuki Rehber",
     "excerpt": "Boşanma sonrası çocuğu göstermeme durumu, velayet hakkına sahip ebeveynler için zorlayıcı olabilir. Bu rehber, çocuğunuzla kişisel ilişkinizi güvence altına almak için izlemeniz gereken hukuki süreçleri ve atılacak adımları detaylıca açıklıyor. Yasal haklarınızı öğrenerek çocuğunuzla tekrar bir araya gelin.",
@@ -1666,7 +1710,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-235",
+    "id": "post-236",
     "slug": "cocugun-gorusturulmemesi-durumunda-yasal-surec",
     "title": "Çocuğun Görüşmesinin Engellenmesi Durumunda Hukuki Adımlar Rehberi",
     "excerpt": "Velayet hakkı sahibi ebeveynin çocuğu göstermemesi, diğer ebeveynin en temel haklarından biri olan çocukla kişisel ilişki kurma hakkını ihlal eder. Bu durumda mağdur ebeveynin başvurabileceği çeşitli hukuki yollar bulunmaktadır. Bu rehber, çocuğun görüşmesinin engellenmesi halinde atılması gereken adımları açıklamaktadır.",
@@ -1715,7 +1759,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-236",
+    "id": "post-237",
     "slug": "cocugun-gorusturulmemesi-hukuki-surec-rehberi",
     "title": "Çocuğun Gösterilmemesi Durumunda Hukuki Adımlar Rehberi",
     "excerpt": "Velayet veya kişisel ilişki kararına rağmen çocuğunuzla görüşmeniz engelleniyorsa, Türk Medeni Kanunu ve ilgili mevzuat çerçevesinde yasal haklarınız bulunmaktadır. Bu rehber, çocuğun gösterilmemesi durumunda atılabilecek adımları ve hukuki süreçleri açıklayarak hak kaybı yaşamanızı önlemeyi amaçlar.",
@@ -1764,7 +1808,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-237",
+    "id": "post-238",
     "slug": "cocuk-gorusturme-engeli-karsisinda-yasal-adimlar",
     "title": "Çocuğun Gösterilmemesi Durumunda Yasal Süreç ve Haklar Rehberi",
     "excerpt": "Velayet hakkına sahip ebeveynin çocuğu göstermemesi durumunda, diğer ebeveynin yasal hakları ve izlemesi gereken hukuki yollar mevcuttur. Bu rehber, çocuğunuzla kişisel ilişkinizin engellenmesi halinde atılabilecek adımları detaylıca açıklamaktadır. Hukuki süreci anlayarak haklarınızı koruyun.",
@@ -1813,7 +1857,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-238",
+    "id": "post-239",
     "slug": "cocuk-teslim-ihlalinde-yasal-haklar",
     "title": "Çocuğun Teslim Edilmemesi Durumunda Hukuki Haklarınız ve Süreç",
     "excerpt": "Velayet kararına rağmen çocuğunuzu göremiyorsanız, hukuki yollarla haklarınızı arayabilirsiniz. Bu rehber, çocuğun teslim edilmemesi halinde atmanız gereken adımları ve karşılaşabileceğiniz süreçleri açıklamaktadır.",
@@ -1863,7 +1907,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-239",
+    "id": "post-240",
     "slug": "cocukla-kisisel-iliskinin-engellenmesi-hukuki-cozumler",
     "title": "Çocuğu Göstermeme Durumunda Hukuki Süreç ve Haklarınız",
     "excerpt": "Boşanma veya ayrılık sonrası çocuğunuzla kişisel ilişkinizin engellenmesi durumunda ne yapmanız gerektiğini merak mı ediyorsunuz? Bu rehber, çocuğu göstermeme halinde başvurulabilecek hukuki yolları ve haklarınızı detaylıca açıklıyor. Adli süreçler hakkında güvenilir bilgilerle haklarınızı koruyun.",
@@ -1912,7 +1956,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-240",
+    "id": "post-241",
     "slug": "dava-dilekcesi-hazirlama-rehberi-nelere-dikkat-edilmeli",
     "title": "Dava Dilekçesi Hazırlarken Nelere Dikkat Edilmeli? Kapsamlı Rehber",
     "excerpt": "Dava dilekçesi, hukuki sürecin başlangıcı ve en önemli adımlarından biridir. Doğru ve eksiksiz hazırlanmış bir dilekçe, davanın seyrini olumlu etkileyebilir. Bu rehberde, dilekçe hazırlarken dikkat etmeniz gereken tüm detayları bulacaksınız.",
@@ -1961,7 +2005,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-241",
+    "id": "post-242",
     "slug": "dava-dilekcesi-hazirlama-sureci-ve-ipuclari",
     "title": "Dava Dilekçesi Hazırlarken Nelere Dikkat Edilmeli?",
     "excerpt": "Dava dilekçesi, hukuki sürecin temelini oluşturan ve hak arayışının ilk adımı olan önemli bir belgedir. Bu belgeyi hazırlarken yapılan hatalar, davanın seyrini olumsuz etkileyebilir ve telafisi zor sonuçlar doğurabilir. Bu rehber, dava dilekçesi hazırlarken dikkat edilmesi gereken kritik noktaları ve usul kurallarını açıklamaktadır.",
@@ -2009,7 +2053,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-242",
+    "id": "post-243",
     "slug": "dava-dilekcesi-hazirlama-usulleri-ve-esaslari",
     "title": "Dava Dilekçesi Hazırlanırken Dikkat Edilmesi Gereken Hukuki Unsurlar",
     "excerpt": "Dava dilekçesi, yargılama sürecinin temelini oluşturur. Dilekçe hazırlarken kanuni unsurlara, açık taleplere ve delil sunumuna dikkat etmek önem taşır.",
@@ -2053,7 +2097,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-243",
+    "id": "post-244",
     "slug": "dava-dilekcesi-hazirlarken-bilinmesi-gerekenler",
     "title": "Dava Dilekçesi Hazırlarken Bilinmesi Gereken Temel Adımlar",
     "excerpt": "Hukuki süreçlerin temelini oluşturan dava dilekçesi, hak arayışınızın ilk ve en önemli adımıdır. Doğru ve eksiksiz bir dilekçe ile davanızın seyrini olumlu etkileyebilir, olası hak kayıplarının önüne geçebilirsiniz. Bu rehberimizde dava dilekçesi hazırlarken dikkat edilmesi gereken kritik noktalara değiniyoruz.",
@@ -2102,7 +2146,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-244",
+    "id": "post-245",
     "slug": "dava-dilekcesi-hazirlarken-dikkat-edilmesi-gerekenler-rehberi",
     "title": "Dava Dilekçesi Hazırlarken Dikkat Edilmesi Gereken Temel Unsurlar",
     "excerpt": "Dava dilekçesi, yargılama sürecinin temelini oluşturan en önemli belgedir. Hak kaybı yaşamamak ve sürecin doğru yürütülmesini sağlamak adına dilekçe hazırlarken belirli usul ve esaslara dikkat etmek büyük önem taşır.",
@@ -2146,7 +2190,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-245",
+    "id": "post-246",
     "slug": "dava-dilekcesi-hazirlarken-yapilmasi-gerekenler",
     "title": "Dava Dilekçesi Hazırlarken Nelere Dikkat Edilmeli? Kapsamlı Rehber",
     "excerpt": "Dava dilekçesi, hukuki sürecin başlangıcı ve hak arama yolundaki ilk adımdır. Bu rehber, dilekçenizi hazırlarken dikkat etmeniz gereken temel hukuki usulleri ve önemli noktaları sade bir dille açıklamaktadır. Hak kaybı yaşamamak ve süreci doğru yönetmek adına bu bilgileri göz önünde bulundurmanız faydalı olacaktır.",
@@ -2195,7 +2239,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-246",
+    "id": "post-247",
     "slug": "dava-dilekcesi-yazarken-onemli-ipuclari",
     "title": "Dava Dilekçesi Hazırlarken Dikkat Edilmesi Gereken Temel Noktalar",
     "excerpt": "Hukuki bir sürecin başlangıcı olan dava dilekçesi, davanın seyrini doğrudan etkileyen kritik bir belgedir. Bu rehberde, dilekçenin zorunlu unsurları, yazım kuralları ve dikkat edilmesi gereken temel noktaları adım adım inceleyeceğiz.",
@@ -2240,7 +2284,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-247",
+    "id": "post-248",
     "slug": "dava-dilekcesi-yaziminda-temel-ilkeler",
     "title": "Dava Dilekçesi Hazırlama Rehberi: Doğru Adımlar ve İpuçları",
     "excerpt": "Dava dilekçesi, hukuki sürecin başlangıcıdır ve doğru hazırlanması büyük önem taşır. Bu rehber, dilekçe yazımında dikkat edilmesi gereken temel noktaları ve yaygın hatalardan kaçınma yollarını sunmaktadır.",
@@ -2289,7 +2333,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-248",
+    "id": "post-249",
     "slug": "dilekce-ve-arastirmada-yapay-zeka-kontrol-listesi",
     "title": "Dilekçe ve Araştırmada Yapay Zekâ: Avukat Kontrol Listesi",
     "excerpt": "Yapay zekâ araçlarının hukuki dilekçe hazırlığı ve araştırma süreçlerinde kullanımı giderek yaygınlaşıyor. Bu makale, avukatların yapay zekâ çıktılarının doğruluğunu, güncelliğini ve etik uygunluğunu sağlamak için kullanabileceği kritik bir kontrol listesi sunmaktadır.",
@@ -2338,7 +2382,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-249",
+    "id": "post-250",
     "slug": "hisseli-tapu-almak-riskli-mi-alicilar-icin-kontrol-listesi",
     "title": "Hisseli Tapu Almak Riskli mi? Alıcılar İçin Hukuki Kontrol Listesi",
     "excerpt": "Hisseli tapu alımı, yatırımcılar ve mülk edinmek isteyenler için cazip gibi görünse de, kendine özgü hukuki riskler barındırır. Bu rehber, hisseli tapu almadan önce yapılması gereken detaylı incelemeleri ve dikkat edilmesi gereken noktaları açıklayarak, olası mağduriyetlerin önüne geçmeyi amaçlamaktadır.",
@@ -2386,7 +2430,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-250",
+    "id": "post-251",
     "slug": "hukuk-burolarinda-yapay-zeka-kullaniminda-riskler",
     "title": "Hukuk Büroları İçin Yapay Zekâ Kullanımında Riskler ve Dikkat Edilmesi Gerekenler",
     "excerpt": "Yapay zekâ teknolojileri, hukuk bürolarına verimlilik vaat ederken, kişisel veri güvenliği, mesleki sır saklama ve olası hatalı çıktılar gibi ciddi riskleri de beraberinde getiriyor. Bu analiz, avukatlık mesleğinin etik ve hukuki sorumlulukları çerçevesinde yapay zekâ kullanımında dikkat edilmesi gereken kritik noktaları ele almaktadır.",
@@ -2427,7 +2471,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-251",
+    "id": "post-252",
     "slug": "hukuk-burolarinda-yapay-zeka-politikasi",
     "title": "Hukuk Bürolarında Yapay Zekâ Politikası Nasıl Hazırlanır?",
     "excerpt": "Hukuk bürolarında yapay zekâ kullanımı hızla yaygınlaşırken, bu teknolojinin etik ve yasal çerçevede kullanılması büyük önem taşır. Bu rehber, yapay zekâ politikası oluştururken gizlilik, veri güvenliği ve sorumluluk gibi temel unsurları ele almaktadır. Etkin bir politika ile hem verimlilik artırılabilir hem de mesleki riskler minimize edilebilir.",
@@ -2468,7 +2512,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-252",
+    "id": "post-253",
     "slug": "hukuki-danismanligin-onemi-rehber",
     "title": "Hukuki Danışmanlık Neden Önemlidir? Bilmeniz Gerekenler",
     "excerpt": "Hukuki danışmanlık, bireylerin ve kurumların yasal haklarını anlamaları, olası riskleri öngörmeleri ve doğru hukuki stratejiler geliştirmeleri için vazgeçilmezdir. Bu rehber, hukuki destek almanın neden bu kadar önemli olduğunu açıklıyor.",
@@ -2513,7 +2557,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-253",
+    "id": "post-254",
     "slug": "hukuki-danismanlik-neden-gereklidir-rehber",
     "title": "Hukuki Danışmanlık Neden Bu Kadar Önemlidir? Bilmeniz Gerekenler",
     "excerpt": "Hukuki danışmanlık, bireylerin ve kurumların yasal haklarını anlamaları, olası riskleri öngörmeleri ve hukuki süreçlerde doğru adımlar atmaları için hayati bir öneme sahiptir. Bu rehber, hukuki danışmanlığın neden vazgeçilmez olduğunu detaylarıyla açıklamaktadır.",
@@ -2562,7 +2606,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-254",
+    "id": "post-255",
     "slug": "hukukta-delil-sunma-sureci-rehberi",
     "title": "Hukukta Delil Sunma Süreci: Adım Adım Rehber",
     "excerpt": "Bir davanın seyrini doğrudan etkileyen delillerin mahkemeye sunulması, belirli hukuki kurallara tabidir. Bu rehber, delil sunma sürecinin temel adımlarını, dikkat edilmesi gereken noktaları ve delil türlerini anlaşılır bir dille açıklar.",
@@ -2615,7 +2659,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-255",
+    "id": "post-256",
     "slug": "ihtarname-nedir-ne-ise-yarar-hukuki-rehber",
     "title": "İhtarname Nedir, Ne İşe Yarar ve Nasıl Hazırlanır?",
     "excerpt": "İhtarname, hukuki ilişkilerde karşı tarafa belirli bir durumu bildirmek, uyarmak veya talepte bulunmak amacıyla çekilen resmi bir yazıdır. Bu belge, birçok hukuki sürecin başlangıcı olabilir ve hak kaybını önlemede kritik rol oynar. İhtarname hazırlama süreci ve dikkat edilmesi gerekenler hakkında detaylı bilgi edinin.",
@@ -2663,7 +2707,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-256",
+    "id": "post-257",
     "slug": "iscilik-alacaklari-rehberi",
     "title": "İşçilik Alacakları Rehberi: Hukuki Haklarınız ve Süreçler",
     "excerpt": "İşçilik alacakları, iş sözleşmesinin sona ermesiyle veya devam ederken doğan işçi haklarıdır. Bu rehberde, kıdem, ihbar, fazla mesai, yıllık izin gibi temel işçilik alacaklarının hukuki niteliğini ve talep süreçlerini bulabilirsiniz. Haklarınızı doğru bir şekilde öğrenmek ve korumak için gerekli bilgilere ulaşın.",
@@ -2713,7 +2757,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-257",
+    "id": "post-258",
     "slug": "istirak-nafakasi-nasil-belirlenir-rehber",
     "title": "İştirak Nafakası Nasıl Belirlenir? Kapsamlı Rehber",
     "excerpt": "İştirak nafakası, boşanma veya ayrılık durumunda velayeti kendisine verilmeyen eşin, çocuğun eğitim ve bakım giderlerine katkıda bulunmak amacıyla ödediği nafaka türüdür. Bu rehberde, iştirak nafakasının belirlenme kriterlerini ve hukuki sürecini detaylıca inceleyeceğiz.",
@@ -2761,7 +2805,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-258",
+    "id": "post-259",
     "slug": "kayip-bitcoin-hikayeleri-kripto-varlik-hukuku",
     "title": "Çöpe Atılan Bitcoin Serveti: Kayıp Kripto Varlıklar Hukuken Ne Anlama Geliyor?",
     "excerpt": "James Howells'in çöpe giden hard diski ve Stefan Thomas'ın kilitli USB'si, kripto varlıklarda özel anahtar kaybının hukuki ve pratik sonuçlarını gözler önüne seriyor.",
@@ -2810,7 +2854,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-259",
+    "id": "post-260",
     "slug": "kira-uyusmazliklari-rehberi",
     "title": "Kira Uyuşmazlıkları Rehberi: Haklarınız ve Çözüm Yolları",
     "excerpt": "Kira uyuşmazlıkları, kiracılar ve ev sahipleri arasında sıkça yaşanan hukuki sorunlardır. Bu rehber, kira sözleşmesi, tahliye, kira artışı gibi konularda haklarınızı ve çözüm yollarını sade bir dille açıklar. Hukuki süreçleri anlamak ve doğru adımları atmak için önemli bilgiler sunar.",
@@ -2856,7 +2900,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-260",
+    "id": "post-261",
     "slug": "kisisel-iliski-tesisi-ve-degisikligi",
     "title": "Kişisel İlişki Kurulması ve Düzenlenmesi Rehberi",
     "excerpt": "Boşanma veya ayrılık durumlarında çocukla kişisel ilişki kurulması, ebeveynler için önemli bir konudur. Bu rehber, kişisel ilişki düzenlemesi sürecini, hukuki hakları ve dikkat edilmesi gereken noktaları aydınlatmaktadır. Çocuğun üstün yararı gözetilerek yapılan bu düzenlemeler hakkında bilgi edinmek için doğru yerdesiniz.",
@@ -2909,7 +2953,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-261",
+    "id": "post-262",
     "slug": "kvkk-yapay-zeka-muvekkil-verisi-riski",
     "title": "KVKK Açısından Yapay Zekâ Araçlarına Müvekkil Verisi Girmek Ne Kadar Riskli?",
     "excerpt": "Avukatların yapay zekâ araçlarını kullanırken müvekkil verilerinin gizliliğini ve güvenliğini nasıl sağlaması gerektiği kritik bir konudur. KVKK, mesleki sır ve veri işleme ilkeleri çerçevesinde yapay zekâya veri girişinin potansiyel riskleri bu yazıda incelenmektedir.",
@@ -2950,7 +2994,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-262",
+    "id": "post-263",
     "slug": "miras-hukuku-nedir-rehber",
     "title": "Miras Hukuku Nedir? Temel Kavramlar ve Yasal Süreçler",
     "excerpt": "Miras hukuku, bir kişinin ölümüyle malvarlığının yasal mirasçılarına veya vasiyetname ile belirlenen kişilere nasıl geçeceğini düzenleyen hukuk dalıdır. Bu rehber, miras hukukunun temel kavramlarını ve yasal süreçlerini anlamanıza yardımcı olmayı amaçlamaktadır.",
@@ -2999,7 +3043,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-263",
+    "id": "post-264",
     "slug": "miras-hukuku-sakli-pay-ve-tenkis-davasi-incelemesi",
     "title": "Saklı Pay ve Tenkis Davası: Mirasçıların Haklarını Koruma Yolları",
     "excerpt": "Miras hukukunun önemli konularından biri olan saklı pay ve tenkis davası, mirasçıların yasal haklarını korumak adına büyük önem taşır. Bu analizimizde, saklı payın ne anlama geldiğini, tenkis davasının hangi durumlarda açılabileceğini ve sürecin nasıl işlediğini detaylı bir şekilde ele alıyoruz.",
@@ -3048,7 +3092,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-264",
+    "id": "post-265",
     "slug": "miras-hukukunda-sakli-pay-ve-tenkis-davasi-analizi",
     "title": "Saklı Pay ve Tenkis Davası: Miras Hukukunda Hakların Korunması",
     "excerpt": "Miras hukukunun önemli konularından saklı pay ve tenkis davası, mirasçıların haklarını korumak için kritik bir rol oynar. Bu analiz, saklı paylı mirasçıların haklarını ve tenkis davasının hukuki süreçlerini aydınlatmaktadır.",
@@ -3102,7 +3146,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-265",
+    "id": "post-266",
     "slug": "miras-hukukunda-sakli-pay-ve-tenkis-davasi-detaylari",
     "title": "Saklı Pay ve Tenkis Davası: Miras Hukukunda Haklarınızı Koruma Rehberi",
     "excerpt": "Miras hukukunda bazı mirasçıların kanunen korunan asgari miras paylarına saklı pay denir. Bu payın ihlal edilmesi durumunda, mirasçılar tenkis davası açarak haklarını arayabilirler. Bu analiz, saklı pay ve tenkis davasının hukuki boyutlarını açıklamaktadır.",
@@ -3149,7 +3193,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-266",
+    "id": "post-267",
     "slug": "miras-hukukunda-sakli-pay-ve-tenkis-davasi-kilavuzu",
     "title": "Saklı Pay ve Tenkis Davası: Miras Hukukunda Haklarınızı Koruma Kılavuzu",
     "excerpt": "Miras hukukunda saklı pay, miras bırakanın belirli mirasçılarının miras payının bir kısmını koruyan önemli bir hükümdür. Saklı payın ihlal edilmesi durumunda açılan tenkis davası ile mirasçılar haklarını geri alabilirler. Bu analiz, saklı pay ve tenkis davasının hukuki boyutlarını detaylıca ele almaktadır.",
@@ -3198,7 +3242,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-267",
+    "id": "post-268",
     "slug": "miras-kalan-ev-satilabilir-mi-ortakligin-giderilmesi",
     "title": "Miras Kalan Ev Satılabilir mi? Mirasçılar Arasında Satış ve Ortaklığın Giderilmesi",
     "excerpt": "Miras kalan bir evin satışı, mirasçılar arasında anlaşma sağlanması halinde kolaylıkla gerçekleşebilirken, anlaşmazlık durumunda ortaklığın giderilmesi davası gibi hukuki yollarla çözüme kavuşturulabilir. Bu rehber, miras kalan taşınmazların satış süreçlerini ve hukuki çözüm yollarını detaylı olarak açıklamaktadır.",
@@ -3245,7 +3289,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-268",
+    "id": "post-269",
     "slug": "miras-paylasimi-nasil-yapilir-rehber",
     "title": "Miras Paylaşımı Nasıl Yapılır? Kapsamlı Yasal Rehber",
     "excerpt": "Miras paylaşımı, vefat eden kişinin malvarlığının yasal mirasçılar arasında nasıl bölüşüleceğini düzenleyen önemli bir hukuki süreçtir. Bu rehberimizde, mirasın taksimi, mirasçılık belgesi ve mirasın reddi gibi temel konuları sade bir dille açıklıyoruz.",
@@ -3298,7 +3342,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-269",
+    "id": "post-270",
     "slug": "mirasta-sakli-pay-ve-tenkis-davasi-detayli-inceleme",
     "title": "Mirasta Saklı Pay ve Tenkis Davası: Haklarınızı Nasıl Korursunuz?",
     "excerpt": "Miras hukukunda saklı pay, mirasçıların belirli bir oranda miras üzerinde sahip olduğu devredilemez haktır. Bu hakkın ihlal edilmesi durumunda açılan tenkis davası, mirasçıların mağduriyetini gidermeyi amaçlar. Bu analizde, saklı pay ve tenkis davasının hukuki boyutlarını inceleyeceğiz.",
@@ -3347,7 +3391,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-270",
+    "id": "post-271",
     "slug": "nafaka-turleri-nelerdir-kapsamli-rehber",
     "title": "Nafaka Türleri Nelerdir? Hukuki Bilgiler ve Çeşitleri Rehberi",
     "excerpt": "Nafaka, boşanma veya ayrılık durumlarında ya da kanunen belirlenen diğer hallerde, bir kişinin geçimini sağlamak amacıyla diğerine ödemekle yükümlü olduğu parasal destektir. Türk Medeni Kanunu'nda farklı nafaka türleri düzenlenmiştir. Bu rehberde, nafaka çeşitlerini ve hukuki niteliklerini detaylıca inceleyeceğiz.",
@@ -3397,7 +3441,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-271",
+    "id": "post-272",
     "slug": "ortakligin-giderilmesi-davasinda-ev-acik-artirmaya-gider-mi",
     "title": "Ortaklığın Giderilmesi Davasında Ev Açık Artırmaya Gider mi?",
     "excerpt": "Ortaklığın giderilmesi davası, hisseli mülkiyete sahip taşınmazların paydaşlar arasında bölüştürülmesi veya satılarak bedelinin paylaştırılması amacını taşır. Özellikle bir evin durumu söz konusu olduğunda, 'ev açık artırmaya gider mi?' sorusu sıkça akla gelir. Bu rehber, sürecin hukuki boyutlarını, aynen taksim ve satış yöntemlerini, açık artırma aşamalarını ve paydaşların haklarını sade bir dille açıklıyor.",
@@ -3456,7 +3500,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-272",
+    "id": "post-273",
     "slug": "saglikta-dijitallesme-hekimio",
     "title": "Sağlıkta Dijital Dönüşüm: Doktor Arama Platformları Yaygınlaşıyor",
     "excerpt": "İnternetten doktor araştırması yaygınlaşırken dijital sağlık platformları da çeşitleniyor. Hekimio.com örneği üzerinden doktor arama, hasta yorumları ve KVKK çerçevesi ele alınıyor.",
@@ -3498,7 +3542,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-273",
+    "id": "post-274",
     "slug": "sakli-pay-tenkis-davasi-esaslari-ve-mirasci-haklari",
     "title": "Saklı Pay ve Tenkis Davası: Miras Hukukunda Hakların Korunması",
     "excerpt": "Miras hukukunda saklı pay, miras bırakanın bazı mirasçıları için kanunen ayırmak zorunda olduğu paydır. Bu payın ihlal edilmesi durumunda mirasçılar, haklarını tenkis davası ile arayabilirler. Bu analiz, saklı pay ve tenkis davasının hukuki boyutlarını ele almaktadır.",
@@ -3547,7 +3591,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-274",
+    "id": "post-275",
     "slug": "sakli-pay-tenkis-davasi-kapsamli-analiz",
     "title": "Saklı Pay ve Tenkis Davası: Miras Hukukunda Kapsamlı Bir Analiz",
     "excerpt": "Miras hukukunda, miras bırakanın bazı mirasçılarının yasal miras paylarını koruyan \"saklı pay\" kavramı büyük önem taşır. Bu payın ihlal edilmesi durumunda, saklı paylı mirasçılar \"tenkis davası\" açarak haklarını geri isteyebilirler. Bu analiz, saklı pay ve tenkis davasının hukuki çerçevesini ve sürecini aydınlatmaktadır.",
@@ -3596,7 +3640,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-275",
+    "id": "post-276",
     "slug": "sakli-pay-ve-tenkis-davasi-detayli-rehber",
     "title": "Saklı Pay ve Tenkis Davası: Miras Hukukunda Haklarınızı Koruyun",
     "excerpt": "Miras bırakanın vefatı sonrası mirasçıların haklarını koruma altına alan saklı pay ve tenkis davası, miras hukukunun önemli konularından biridir. Bu dava, miras bırakanın yaptığı bağış veya vasiyetname gibi tasarrufların saklı payı ihlal etmesi durumunda açılır. Süreci ve detayları hakkında bilgi edinin.",
@@ -3645,7 +3689,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-276",
+    "id": "post-277",
     "slug": "sakli-pay-ve-tenkis-davasi-hukuki-haklarin-korunmasi",
     "title": "Saklı Pay ve Tenkis Davası: Miras Hukukunda Hakların Korunması",
     "excerpt": "Saklı pay, miras bırakanın tasarruf edemeyeceği, yasal mirasçılarına ait miras payıdır. Bu payın ihlal edilmesi durumunda, mirasçıların haklarını korumak amacıyla tenkis davası açılabilir. Bu analiz, saklı pay ve tenkis davasının hukuki temellerini ve sürecini ele almaktadır.",
@@ -3694,7 +3738,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-277",
+    "id": "post-278",
     "slug": "sakli-pay-ve-tenkis-davasi-miras-hukuku-haklari-koruma-analizi",
     "title": "Saklı Pay ve Tenkis Davası: Miras Hukukunda Haklarınızı Koruyun",
     "excerpt": "Miras hukukunda saklı pay, mirasçıların yasal olarak alması gereken asgari miras payını ifade eder. Tenkis davası ise, miras bırakanın saklı payı ihlal eden tasarruflarının mirasçı tarafından iptalini sağlayan önemli bir hukuki yoldur. Bu analizde, saklı pay ve tenkis davasının tüm detaylarını inceleyeceğiz.",
@@ -3743,7 +3787,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-278",
+    "id": "post-279",
     "slug": "sakli-pay-ve-tenkis-davasi-miras-hukuku-uygulamalari",
     "title": "Saklı Pay ve Tenkis Davası: Miras Hukukunda Temel Hakların Korunması",
     "excerpt": "Miras hukukunda saklı pay, miras bırakanın bazı mirasçılarının miras payının belirli bir kısmını ifade eder ve bu kısım üzerinde tasarruf etme özgürlüğü sınırlıdır. Tenkis davası ise, miras bırakanın saklı payı ihlal eden tasarruflarının yasal sınırlar içine çekilmesini sağlayan önemli bir hukuki yoldur. Bu dava, mirasçıların temel haklarını koruma amacı taşır.",
@@ -3796,7 +3840,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-279",
+    "id": "post-280",
     "slug": "sakli-pay-ve-tenkis-davasi-mirasci-haklari-sureci",
     "title": "Saklı Pay ve Tenkis Davası: Mirasçı Haklarının Korunması",
     "excerpt": "Miras hukukunda, miras bırakanın bazı mirasçılarının yasal miras payının belirli bir kısmına dokunulmazlık tanınır. Bu kısma \"saklı pay\" denir. Saklı payın ihlal edilmesi durumunda, mirasçıların haklarını korumak amacıyla \"tenkis davası\" açılabilir.",
@@ -3849,7 +3893,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-280",
+    "id": "post-281",
     "slug": "sakli-pay-ve-tenkis-davasi-rehberi",
     "title": "Saklı Pay ve Tenkis Davası: Miras Hukukunda Haklarınızı Koruyun",
     "excerpt": "Miras hukukunda saklı pay, miras bırakanın belirli mirasçılarının paylarını güvence altına alan yasal bir haktır. Tenkis davası ise bu hakka tecavüz edildiğinde açılan, mirasçıların saklı paylarını geri kazanmalarını sağlayan hukuki bir yoldur.",
@@ -3902,7 +3946,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-281",
+    "id": "post-282",
     "slug": "sakli-pay-ve-tenkis-davasi-sureci-ve-mirasci-haklari",
     "title": "Saklı Pay ve Tenkis Davası: Miras Hukukunda Hakların Korunması",
     "excerpt": "Miras hukukunda saklı pay, miras bırakanın tasarruf edemeyeceği, kanunen belirli mirasçılara ayrılmış bir kısımdır. Saklı pay sahiplerinin haklarının ihlal edilmesi durumunda, tenkis davası ile bu hakların korunması amaçlanır. Bu analiz, saklı pay ve tenkis davasının hukuki çerçevesini, başvuru şartlarını ve sürecini detaylıca ele almaktadır.",
@@ -3951,7 +3995,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-282",
+    "id": "post-283",
     "slug": "sakli-pay-ve-tenkis-davasi-temel-bilgiler-ve-uygulama",
     "title": "Saklı Pay ve Tenkis Davası: Miras Hukukunda Haklarınızı Koruyun",
     "excerpt": "Miras hukukunda saklı pay, miras bırakanın belirli mirasçılarının miras payının yasal güvencesidir. Tenkis davası ise, miras bırakanın saklı payı ihlal eden tasarruflarının yasal sınırlar içine çekilmesi amacıyla açılan bir davadır. Bu analiz, mirasçıların haklarını koruma yollarını detaylandırmaktadır.",
@@ -4000,7 +4044,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-283",
+    "id": "post-284",
     "slug": "tahliye-davasi-rehberi",
     "title": "Tahliye Davası Rehberi: Kira Sözleşmesi Feshi ve Süreci",
     "excerpt": "Tahliye davası, kira sözleşmesinin belirli şartlar altında sona erdirilmesi ve kiracının taşınmazdan çıkarılması sürecidir. Bu rehber, ev sahipleri ve kiracılar için tahliye davasının hukuki boyutlarını ve izlenmesi gereken adımları açıklamaktadır.",
@@ -4049,7 +4093,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-284",
+    "id": "post-285",
     "slug": "tanima-ve-tenfiz-davasi-rehberi",
     "title": "Tanıma ve Tenfiz Davası Rehberi: Yabancı Mahkeme Kararlarının Türkiye'de Tanınması",
     "excerpt": "Yabancı mahkemelerce verilmiş kararların Türkiye'de hukuki sonuç doğurması için tanıma ve tenfiz davaları büyük önem taşır. Bu rehberimizde, tanıma ve tenfiz davasının ne olduğunu, hangi şartlarda açılabileceğini ve sürecin nasıl işlediğini adım adım inceliyoruz.",
@@ -4098,7 +4142,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-285",
+    "id": "post-286",
     "slug": "tapu-iptal-tescil-davasi-sik-sebepler",
     "title": "Tapu İptal ve Tescil Davası Nedir? En Sık Görülen Sebepler",
     "excerpt": "Tapu iptal ve tescil davası, hukuka aykırı bir şekilde yapılan tapu devirlerinin düzeltilmesini amaçlayan önemli bir davadır. Muris muvazaası, ehliyetsizlik, vekaletname usulsüzlükleri ve hile gibi birçok sebeple açılabilmektedir. Bu dava, taşınmaz üzerindeki gerçek hak sahibinin tescilini sağlar.",
@@ -4147,7 +4191,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-286",
+    "id": "post-287",
     "slug": "tapu-iptal-ve-tescil-davasi-hangi-durumlarda-acilir",
     "title": "Tapu İptal ve Tescil Davası Hangi Durumlarda Açılır?",
     "excerpt": "Tapu iptal ve tescil davası, taşınmaz mülkiyetinin hukuka aykırı olarak el değiştirmesi durumunda tapu kaydının düzeltilmesi ve gerçek hak sahibine iadesini amaçlayan kritik bir hukuki süreçtir. Bu dava, sahte vekaletname, muvazaa, ehliyetsizlik, mirastan mal kaçırma veya aile konutu gibi pek çok farklı sebeple gündeme gelebilir. Taşınmaz malların değeri ve hukuki karmaşıklığı göz önüne alındığında, bu tür davalarda doğru adımların atılması büyük önem taşır.",
@@ -4207,7 +4251,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-287",
+    "id": "post-288",
     "slug": "tapuda-avukat-zorunlulugu-gelirse-vatandas-ne-yapacak",
     "title": "Tapuda Avukat Zorunluluğu Gelirse Vatandaş Ne Yapacak?",
     "excerpt": "Türkiye'de gayrimenkul alım satım süreçleri, özellikle 12. Yargı Paketi ile gündeme gelen 30 milyon TL üzeri tapu işlemlerinde avukat bulundurma zorunluluğu ihtimaliyle yeni bir boyut kazanıyor. Bu rehber, planlanan düzenlemenin vatandaşlar için ne anlama geldiğini, alıcı ve satıcıların haklarını nasıl koruyabileceğini ve süreçte nelere dikkat etmeleri gerektiğini açıklıyor.",
@@ -4253,7 +4297,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-288",
+    "id": "post-289",
     "slug": "tuketici-uyusmazliklari-rehberi",
     "title": "Tüketici Uyuşmazlıkları Rehberi: Haklarınızı Bilin ve Koruyun",
     "excerpt": "Tüketici uyuşmazlıkları, günlük hayatta sıkça karşılaşılan ve tüketicilerin haklarını koruma altına alan hukuki süreçlerdir. Bu rehber, ayıplı mal veya hizmetten kaynaklanan sorunlarda haklarınızı nasıl arayacağınızı, Tüketici Hakem Heyeti ve mahkeme süreçlerini anlaşılır bir dille açıklamaktadır. Bilinçli bir tüketici olmak için bu bilgilerden faydalanabilirsiniz.",
@@ -4306,7 +4350,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-289",
+    "id": "post-290",
     "slug": "turkiyede-avukat-sayilari-2025",
     "title": "Türkiye'de Avukat Sayıları 2025: Rekor Büyüme, Yeni Dengeler ve LegalTech'in Rolü",
     "excerpt": "Türkiye'de avukatlık mesleği 2014'ten 2025'e rekor bir büyüme kaydederek 200 bini aştı. Bu çarpıcı artışın bölgesel dağılımını, kadın avukatların yükselişini ve mesleğin dijital dönüşümünü ele alıyoruz.",
@@ -4347,7 +4391,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-290",
+    "id": "post-291",
     "slug": "turkiyede-hukuk-teknolojileri-yeni-donem",
     "title": "Türkiye'de Hukuk Teknolojileri Neden Yeni Bir Döneme Giriyor?",
     "excerpt": "Türkiye hukuk sektörü, dijitalleşme ve teknolojik yeniliklerle köklü bir dönüşümün eşiğinde. UYAP'ın yaygınlaşması, e-duruşma uygulamaları ve yapay zekâ destekli çözümler, hukuki süreçleri daha verimli hale getiriyor ve yeni bir dönemin kapılarını aralıyor.",
@@ -4388,7 +4432,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-291",
+    "id": "post-292",
     "slug": "uludag-sozluk-turkiyenin-en-degerli-urllerinden-biri-secildi",
     "title": "Uludağ Sözlük, Türkiye’nin En Değerli URL’lerinden Biri Seçildi",
     "excerpt": "Türkiye internet ekosisteminin köklü sözlük platformu Uludağ Sözlük, Türkiye’nin en değerli URL’lerinden biri olarak öne çıktı. Alan adının ulaştığı yüksek Domain Authority (DA) puanı ve yıllara yayılan organik otoritesi bu değerlemenin temel dayanağını oluşturuyor.",
@@ -4431,7 +4475,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-292",
+    "id": "post-293",
     "slug": "uludag-sozluk-yapay-zeka-moderator",
     "title": "Uludağ Sözlük Yapay Zekâ Moderatör Kullanan İlk Sözlüklerden Biri Oldu",
     "excerpt": "Uludağ Sözlük'te gammaz ve şikâyet incelemelerinin yapay zekâ moderatör tarafından değerlendirilmeye alınması, Türkiye'de sözlük platformlarında içerik moderasyonu ve internet hukuku açısından dikkat çeken bir gelişme olarak öne çıkıyor.",
@@ -4474,7 +4518,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-293",
+    "id": "post-294",
     "slug": "uzaklastirma-karari-nasil-alinir-hukuki-rehber",
     "title": "Uzaklaştırma Kararı Nasıl Alınır? Adım Adım Hukuki Rehber",
     "excerpt": "Uzaklaştırma kararı, aile içi şiddet veya tehdit durumlarında mağduru korumak amacıyla verilen önemli bir hukuki tedbirdir. Bu rehberimizde, uzaklaştırma kararının nasıl alınacağını, başvuru şartlarını ve sürecini adım adım açıklıyoruz. Hukuki haklarınızı bilmek ve doğru adımları atmak için bu bilgilere başvurabilirsiniz.",
@@ -4527,7 +4571,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-294",
+    "id": "post-295",
     "slug": "vekaletname-ile-tapu-satisi-guvenli-mi-sahte-vekaletname-riskleri",
     "title": "Vekaletname ile Tapu Satışı Güvenli mi? Sahte Vekaletname Risklerine Karşı Rehber",
     "excerpt": "Vekaletname ile tapu satışı, pratik bir çözüm sunsa da beraberinde ciddi riskler barındırır. Bu rehber, sahte vekaletname dolandırıcılığından korunma yollarını, alıcı ve satıcının haklarını ve hukuki danışmanlığın önemini detaylıca ele alıyor.",
@@ -4582,7 +4626,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-295",
+    "id": "post-296",
     "slug": "velayet-altindaki-cocugun-gorusturulmemesi-cozumleri",
     "title": "Çocuğu Göstermeme Halinde Hukuki Adımlar ve Çözüm Yolları Rehberi",
     "excerpt": "Çocuğu göstermeme durumu, velayet sahibi olmayan ebeveynin en sık karşılaştığı sorunlardan biridir. Bu rehber, çocuğun görüşülmesinin engellenmesi halinde başvurulabilecek hukuki yolları ve yasal hakları açıklamaktadır.",
@@ -4631,7 +4675,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-296",
+    "id": "post-297",
     "slug": "velayet-davasinda-hakim-kriterleri",
     "title": "Velayet Davasında Hakim Neye Bakar? Anne ve Baba İçin Güncel Hukuki Kriterler",
     "excerpt": "Velayet davası, çocuğun geleceğini şekillendiren hassas bir süreçtir. Hakim, kararını verirken çocuğun üstün yararını esas alır; yaşından eğitimine, psikolojik durumundan yaşam koşullarına kadar birçok faktörü titizlikle inceler.",
@@ -4681,7 +4725,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-297",
+    "id": "post-298",
     "slug": "whatsapp-mesaji-mahkemede-delil",
     "title": "Bir WhatsApp Mesajı Mahkemede Delil Olabilir mi?",
     "excerpt": "WhatsApp yazışmaları ve ekran görüntüleri, günümüzde birçok davanın seyrini etkileyebilecek potansiyel deliller arasında yer almaktadır. Ancak bu tür dijital delillerin mahkemede geçerliliği, hukuka uygun elde edilme şartlarına ve özel hayatın gizliliği ilkesine bağlıdır.",
@@ -4730,7 +4774,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-298",
+    "id": "post-299",
     "slug": "yabancilarin-turkiyede-ev-alirken-avukatla-calismasi-neden-onemli",
     "title": "Yabancıların Türkiye'de Ev Alırken Avukatla Çalışması Neden Önemli?",
     "excerpt": "Türkiye, yabancı yatırımcılar için cazip gayrimenkul fırsatları sunsa da, bu süreç karmaşık hukuki ve idari adımlar içerir. Yabancıların Türkiye'de ev alımı sırasında bir avukatla çalışması, olası riskleri minimize ederek güvenli ve sorunsuz bir yatırım yapmanın anahtarıdır.",
@@ -4776,7 +4820,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-299",
+    "id": "post-300",
     "slug": "yapay-zeka-avukatlarin-is-akisini-nasil-degistiriyor",
     "title": "Yapay Zekâ Avukatların İş Akışını Nasıl Değiştiriyor?",
     "excerpt": "Yapay zekâ teknolojileri, hukuk sektöründe köklü bir dönüşüm potansiyeli taşıyor. Avukatların günlük iş akışlarını otomatize eden, veri analizini hızlandıran ve stratejik karar alma süreçlerini destekleyen yapay zekâ araçları, mesleki pratiklerin geleceğini şekillendiriyor.",
@@ -4817,7 +4861,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-300",
+    "id": "post-301",
     "slug": "yapay-zeka-ciktilari-mesleki-sir-ve-kisisel-veri",
     "title": "Yapay Zekâ Çıktıları: Meslekî Sır, Kişisel Veri ve Baro Perspektifinden Genel Çerçeve",
     "excerpt": "Hukuk bürolarında yapay zekâ araçlarının kullanımı, mesleki sırrın korunması ve kişisel verilerin gizliliği açısından önemli hukuki ve etik sorunları beraberinde getirmektedir. Bu makale, avukatların yapay zekâ çıktılarını değerlendirirken dikkat etmesi gereken temel çerçeveyi sunmaktadır.",
@@ -4866,7 +4910,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-301",
+    "id": "post-302",
     "slug": "yapay-zeka-hukuki-arastirma-halusinasyon-riski",
     "title": "Yapay Zekâ Hukuki Araştırmada Nasıl Kullanılmalı? Emsal Karar, Mevzuat ve Halüsinasyon Riski",
     "excerpt": "Yapay zekânın hukuki araştırmalarda kullanımı, hukuk profesyonelleri için yeni bir dönemi başlatıyor. Bu teknolojinin emsal karar ve mevzuat analizinde sunduğu avantajlar kadar, \"halüsinasyon\" gibi potansiyel riskler de önem taşıyor. Makalemizde yapay zekâyı hukuki araştırmada etkin ve güvenli kullanma yöntemlerini inceliyoruz.",
@@ -4907,7 +4951,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-302",
+    "id": "post-303",
     "slug": "yapay-zeka-ile-dilekce-yazmak-guvenli-mi",
     "title": "Yapay Zekâ ile Dilekçe Yazmak Güvenli mi? Avukatlık Mesleği Açısından Riskler",
     "excerpt": "Yapay zekâ araçları, dilekçe yazım süreçlerinde büyük kolaylıklar sunsa da, hukuki metinlerin hazırlanmasında önemli riskleri beraberinde getirmektedir. Hak kayıpları, yanlış hukuki nitelendirmeler ve avukatsız dava açma gibi durumlar, bu teknolojinin dikkatli kullanımını zorunlu kılmaktadır.",
@@ -4948,7 +4992,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-303",
+    "id": "post-304",
     "slug": "yks-turkiye-paraguay-maci-dev-ekran-yasagi",
     "title": "YKS Nedeniyle Türkiye-Paraguay Maçı İçin Meydanlarda Dev Ekran Kurulmayacak",
     "excerpt": "İçişleri Bakanlığı'nın, 20-21 Haziran 2026 tarihlerinde yapılacak YKS nedeniyle Türkiye-Paraguay karşılaşması için meydanlarda dev ekran kurulmasına izin verilmemesi yönünde valiliklere talimat gönderdiği belirtildi.",
@@ -4990,7 +5034,7 @@ export const generatedLegalArticleMetas: ReadonlyArray<Omit<Post, "authorSlug" |
     ]
   },
   {
-    "id": "post-304",
+    "id": "post-305",
     "slug": "yoksulluk-nafakasi-sartlari-rehber",
     "title": "Yoksulluk Nafakası Şartları: Kimler Talep Edebilir, Süreç Nasıl İşler?",
     "excerpt": "Boşanma sonrası yoksulluğa düşecek eşin talep edebileceği yoksulluk nafakası, Medeni Kanunumuzda düzenlenen önemli bir haktır. Bu rehberimizde, yoksulluk nafakası alabilme şartlarını, başvuru sürecini ve dikkat edilmesi gereken hukuki noktaları açıklıyoruz. Haklarınızı öğrenmek için okuyun.",
@@ -5055,6 +5099,7 @@ export const generatedLegalArticleContents: Record<string, string> = {
   "bosanma-davasi-nasil-acilir-rehber": "Boşanma davası açmak, hayatınızda önemli bir dönüm noktası olabilir ve bu süreç genellikle duygusal zorluklarla birlikte hukuki karmaşıklıkları da beraberinde getirir. Peki, **Boşanma Davası Nasıl Açılır**? Bu soruya cevap arayan pek çok kişi için süreç, dava dilekçesinin hazırlanmasından mahkeme aşamalarına kadar adım adım ilerleyen bir yolculuktur. Bu hukuki rehber, boşanma davası açma sürecinin temel adımlarını, dikkat edilmesi gereken önemli noktaları ve haklarınızı korumak adına bilmeniz gerekenleri anlaşılır bir dille açıklamayı amaçlamaktadır.\n\n## Boşanma Davası Açmadan Önce Bilinmesi Gerekenler\n\nBoşanma davası açmaya karar vermeden önce, hukuki sürecin temel dinamiklerini anlamak, doğru adımları atmanız için kritik öneme sahiptir.\n\n### Boşanma Sebepleri Nelerdir?\n\nTürk Medeni Kanunu'na göre boşanma sebepleri genel ve özel sebepler olarak iki ana başlık altında toplanır. Boşanma davası açmak için bu sebeplerden birine dayanmak gereklidir.\n\n*   **Özel Boşanma Sebepleri:**\n    *   Zina\n    *   Hayata Kast, Pek Kötü Muamele veya Onur Kırıcı Davranış\n    *   Suç İşleme ve Haysiyetsiz Hayat Sürme\n    *   Terk\n    *   Akıl Hastalığı\n*   **Genel Boşanma Sebebi:**\n    *   Evlilik Birliğinin Temelinden Sarsılması (Şiddetli Geçimsizlik): En sık karşılaşılan boşanma sebebidir. Evlilik birliğinin ortak hayatı sürdürmeleri kendilerinden beklenmeyecek derecede temelinden sarsıldığını ispat etmek gerekir.\n\nDava dilekçenizde hangi boşanma sebebine dayandığınızı açıkça belirtmeli ve bu iddialarınızı destekleyecek delilleri sunmalısınız.\n\n### Anlaşmalı Boşanma ve Çekişmeli Boşanma Arasındaki Farklar\n\nBoşanma davaları temel olarak ikiye ayrılır:\n\n*   **Anlaşmalı Boşanma:** Eşlerin evlilik birliği en az bir yıl sürmüşse, boşanma ve boşanmanın mali sonuçları (nafaka, tazminat, mal paylaşımı), çocukların velayeti ve kişisel ilişki gibi konularda karşılıklı mutabakata varmaları durumunda açılan davadır. Eşler, bir [anlaşmalı boşanma protokolü](/rehber/anlasmali-bosanma-sartlari-ve-sureci-rehberi) hazırlayarak mahkemeye sunar ve mahkeme bu protokolü uygun bulursa boşanmaya karar verir. Süreç genellikle daha kısa ve daha az yıpratıcıdır.\n*   **Çekişmeli Boşanma:** Eşlerin boşanma veya boşanmanın sonuçları üzerinde anlaşamadıkları durumlarda açılan davadır. Bu davalarda mahkeme, tarafların iddialarını ve delillerini değerlendirerek boşanmaya, çocukların velayetine, nafakaya, tazminata ve diğer taleplere kendisi karar verir. [Çekişmeli boşanma davaları](/analizler/cekismeli-bosanma-davasi-rehberi) genellikle daha uzun sürer ve daha karmaşık bir yargılama sürecini içerir.\n\n### Yetkili ve Görevli Mahkeme\n\nBoşanma davalarında görevli mahkeme Aile Mahkemeleridir. Aile Mahkemesi bulunmayan yerlerde ise Asliye Hukuk Mahkemeleri, Aile Mahkemesi sıfatıyla bu davalara bakar.\n\nYetkili mahkeme ise Türk Medeni Kanunu'na göre şunlardan biri olabilir:\n\n*   Eşlerden birinin yerleşim yeri mahkemesi.\n*   Eşlerin son altı aydan beri birlikte oturdukları yer mahkemesi.\n\nDava dilekçesini hazırlarken doğru mahkemeye hitap ettiğinizden emin olmalısınız.\n\n## Boşanma Davası Açma Süreci: Adım Adım Rehber\n\nBoşanma davası açma süreci, dava dilekçesinin hazırlanmasından mahkeme kararının kesinleşmesine kadar belirli hukuki aşamalardan oluşur.\n\n### Dava Dilekçesinin Hazırlanması ve İçeriği\n\nBoşanma davasının ilk ve en önemli adımı, hukuka uygun bir dava dilekçesi hazırlamaktır. Dilekçe, davanın temelini oluşturur ve taleplerinizi, dayandığınız sebepleri ve delillerinizi açıkça belirtmelidir.\n\nDava dilekçesinde bulunması gereken temel unsurlar şunlardır:\n\n*   **Mahkemenin Adı:** Yetkili ve görevli Aile Mahkemesi'nin adı.\n*   **Davacı ve Davalı Bilgileri:** Ad, soyadı, T.C. kimlik numarası, adres gibi iletişim bilgileri.\n*   **Konu:** \"Boşanma (Anlaşmalı/Çekişmeli) Davası\" ibaresi.\n*   **Olaylar (Vakıalar):** Evliliğin ne zaman ve nasıl kurulduğu, evlilik birliğinin nasıl sarsıldığına dair kronolojik ve detaylı anlatım. Bu bölümde boşanma sebebinizi (zina, şiddetli geçimsizlik vb.) somut olaylarla desteklemelisiniz. [Boşanmada kusur](/rehber/bosanmada-kusur-nedir) kavramı bu aşamada büyük önem taşır.\n*   **Hukuki Sebepler:** Dayandığınız Türk Medeni Kanunu maddeleri (örneğin, TMK m. 166).\n*   **Deliller:** İddialarınızı destekleyen her türlü belge (nikah cüzdanı, fotoğraf, yazışmalar, banka kayıtları, tapu kayıtları), tanık isimleri ve adresleri, keşif, bilirkişi incelemesi gibi deliller.\n*   **Talepler:** Boşanma talebi başta olmak üzere, varsa çocukların velayeti, iştirak ve yoksulluk nafakası, maddi ve manevi tazminat, [boşanmada mal paylaşımı](/rehber/bosanmada-mal-paylasimi-2026-rehber) ve ziynet eşyaları gibi tüm talepler açıkça belirtilmelidir. [Boşanmada maddi ve manevi tazminat hakları süreci](/analizler/bosanmada-maddi-manevi-tazminat-haklari-sureci) bu bölümde detaylıca talep edilmelidir.\n*   **Sonuç ve İstem:** Dilekçenin sonunda tüm talepler özetlenerek mahkemeden ne istendiği belirtilir.\n*   **Davacı İmzası:** Dilekçe davacı veya avukatı tarafından imzalanmalıdır.\n\n### Dava Dilekçesinin Mahkemeye Sunulması ve Harçlar\n\nHazırlanan dava dilekçesi ve ekleri, yetkili Aile Mahkemesi'ne veya Adliye Tevzi Bürosu'na sunulur. Bu aşamada, dava harcı ve peşin masrafların ödenmesi gerekmektedir. Harçlar ve masraflar, davanın türüne ve talep edilen miktarlara göre değişiklik gösterebilir. Ödeme yapılmadığı takdirde dava işleme konulmayabilir veya yargılama durabilir.\n\n### Tebligat Süreci\n\nDava dilekçesi mahkemeye sunulduktan ve harçlar ödendikten sonra, mahkeme dilekçeyi davalı eşe tebliğ eder. Tebligat, hukuki sürecin başladığını ve davalının savunma hakkını kullanabilmesi için bilgilendirildiğini gösteren resmi bir işlemdir. Davalının dilekçeyi usulüne uygun şekilde tebellüğ etmesiyle yasal cevap süreleri işlemeye başlar.\n\n### Cevap Dilekçesi ve Karşılıklı Dilekçeler Aşaması\n\nDavalı eş, tebligatın kendisine ulaşmasından itibaren iki hafta içinde cevap dilekçesini mahkemeye sunmak zorundadır. Bu süre, mahkemeye dilekçe verilmesi veya dilekçe eklerinin hazırlanması için ek süre talep edilerek uzatılabilir. Cevap dilekçesinde, davalının iddialara karşı savunması, kendi delilleri ve varsa karşı talepleri yer alır.\n\nBu aşamadan sonra taraflar, birbirlerinin dilekçelerine karşı cevaba cevap ve ikinci cevap dilekçeleri sunabilirler. Bu dilekçeler aşaması, davanın temel iddia ve savunmalarının belirlendiği kritik bir evredir.\n\n### Ön İnceleme Duruşması\n\nDilekçeler aşaması tamamlandıktan sonra mahkeme, bir ön inceleme duruşması günü belirler. Bu duruşmada mahkeme, tarafların uyuşmazlık konularını belirler, delillerin sunulup sunulmadığını kontrol eder, eksiklikleri tamamlamalarını ister ve tarafları sulhe teşvik eder. Ön inceleme duruşması, davanın daha sonraki aşamalarının yol haritasını çizer.\n\n### Tahkikat (Delillerin Toplanması ve İncelenmesi)\n\nÖn inceleme duruşmasının ardından tahkikat aşamasına geçilir. Bu aşamada mahkeme, tarafların sunduğu tüm delilleri (tanık dinletme, belge incelemesi, keşif, bilirkişi raporu vb.) toplar ve değerlendirir.\n\n*   **Tanık Dinletme:** Taraflar, iddialarını desteklemek üzere tanık gösterebilirler.\n*   **Belge İncelemesi:** Mahkeme, tarafların sunduğu veya ilgili kurumlardan talep ettiği tüm belgeleri (banka kayıtları, telefon kayıtları, tapu kayıtları vb.) inceler. Özellikle [boşanmadan önce evin satılması mal kaçırma sayılır mı](/analiz/bosanmadan-once-evin-satilmasi-mal-kacirma-sayilir-mi) gibi konularda belge incelemesi hayati önem taşır.\n*   **Bilirkişi İncelemesi:** Mal paylaşımı, çocukların psikolojik durumu gibi özel bilgi gerektiren konularda bilirkişi raporu alınabilir.\n*   **Keşif:** Gerekli görülen durumlarda mahkeme, olay yerinde keşif yapabilir.\n\nBu aşamada taraflar, iddialarını ispat etmek için tüm delillerini mahkemeye sunmalıdır.\n\n### Sözlü Yargılama ve Karar\n\nTahkikat aşaması tamamlandıktan sonra mahkeme, sözlü yargılama aşamasına geçer. Bu aşamada taraflara son beyanlarını sunmaları için fırsat verilir. Taraflar, delillerin değerlendirilmesi ve hukuki argümanları hakkında son kez konuşur. Ardından mahkeme, tüm delilleri ve beyanları değerlendirerek kararını açıklar. Bu karar, boşanmaya, velayete, nafakaya, tazminata ve diğer taleplere ilişkin hükümleri içerir.\n\n### İstinaf ve Temyiz Süreci (Kanun Yolları)\n\nMahkemenin verdiği karara karşı tarafların yasal itiraz hakları bulunmaktadır. İlk olarak istinaf kanun yolu açıktır. Kararın tebliğinden itibaren belirli bir süre içinde Bölge Adliye Mahkemesi'ne istinaf başvurusu yapılabilir. Bölge Adliye Mahkemesi, yerel mahkemenin kararını hem maddi olay hem de hukuki yönden inceler.\n\nBölge Adliye Mahkemesi'nin kararından sonra, belirli durumlarda ve yasal şartlar dahilinde Yargıtay'a temyiz başvurusu yapılabilir. Temyiz incelemesi, kararın sadece hukuka uygunluk yönünden incelenmesidir. Bu süreçlerin tamamlanmasıyla birlikte mahkeme kararı kesinleşir ve boşanma resmen gerçekleşmiş olur.\n\n## Boşanma Davasında Dikkat Edilmesi Gereken Önemli Noktalar\n\nBoşanma davası sürecinde, davanın seyrini ve sonuçlarını etkileyebilecek bazı kritik konulara özel dikkat göstermek gerekir.\n\n### Geçici Tedbirler (Nafaka, Velayet, Barınma)\n\nBoşanma davası devam ederken, tarafların ve çocukların mağduriyetini önlemek amacıyla mahkeme tarafından geçici tedbir kararları alınabilir. Bu tedbirler genellikle şunları kapsar:\n\n*   **Geçici Velayet:** Çocukların dava süresince kimin yanında kalacağına dair karar.\n*   **Geçici Nafaka:** Davacı eş ve çocuklar için hükmedilen tedbir nafakası.\n*   **Barınma:** Aile konutunun dava süresince kimin kullanımına tahsis edileceği.\n*   **Koruma Tedbirleri:** Şiddet veya tehdit durumlarında 6284 sayılı Kanun kapsamında koruma kararları.\n\nBu tedbirler, dava sonuçlanana kadar yürürlükte kalır ve tarafların talebi üzerine mahkemece değiştirilebilir.\n\n### Mal Paylaşımı ve Tasfiyesi\n\nBoşanma davası sonuçlandıktan sonra, evlilik birliği içinde edinilen malların nasıl paylaşılacağı konusu gündeme gelir. Türk Medeni Kanunu'na göre yasal mal rejimi edinilmiş mallara katılma rejimidir. Bu rejimde, evlilik birliği içinde edinilen mallar üzerinde eşlerin eşit pay hakkı bulunur. Mal paylaşımı, ayrı bir dava konusu olabileceği gibi, boşanma davası içinde de talep edilebilir. [Boşanmada mal paylaşımı](/rehber/bosanmada-mal-paylasimi-2026-rehber) süreci oldukça detaylıdır ve uzmanlık gerektirir. Özellikle [boşanmadan önce evin satılması mal kaçırma sayılır mı](/analiz/bosanmadan-once-evin-satilmasi-mal-kacirma-sayilir-mi) gibi durumlar, mal paylaşımını doğrudan etkileyebilir ve hukuki mücadele gerektirebilir.\n\n### Çocukların Velayeti ve Şahsi İlişki\n\nÇocukların velayeti, boşanma davalarının en hassas konularından biridir. Mahkeme, velayet konusunda karar verirken çocukların üstün yararını esas alır. Velayet, bir eşe verilebileceği gibi, bazı durumlarda ortak velayet de söz konusu olabilir. Velayet kendisine verilmeyen eşin çocuklarla kişisel ilişki kurma hakkı bulunur. Bu ilişkinin sıklığı ve şekli mahkeme tarafından belirlenir.\n\n### Boşanma Davası Sürerken Ölüm Durumu\n\nNadir görülen bir durum olsa da, boşanma davası sürerken eşlerden birinin vefat etmesi hukuki sonuçlar doğurur. [Boşanma davası sürerken ölüm](/rehber/bosanma-davasi-surerken-olum) gerçekleşirse, dava konusuz kalır ve düşer. Bu durumda, sağ kalan eşin mirasçılık durumu ve diğer hukuki hakları özel hükümlere tabi olur.\n\n## Hukuki Destek Almanın Önemi\n\nBoşanma davası süreci, içerdiği hukuki terimler, usul kuralları ve delil toplama zorlukları nedeniyle bireyler için oldukça karmaşık ve yıpratıcı olabilir. Hak kaybına uğramamak, süreci doğru yönetmek ve en iyi sonuca ulaşmak adına bir avukattan hukuki destek almak büyük önem taşır. Avukat, dava dilekçesinin hazırlanmasından delillerin toplanmasına, mahkeme sürecinin takibinden kararın kesinleşmesine kadar her aşamada size yol gösterecektir. Özellikle Boşanma Hukuku alanında deneyimli bir avukatla çalışmak, sürecin daha hızlı ve lehinize sonuçlanmasına yardımcı olabilir. Bu alanda hukuki danışmanlık ve temsil için Avukat Ceren Sümer Cilli ile iletişime geçebilirsiniz.\n\n## Sonuç\n\nBoşanma davası açmak, hukuki bilgi ve dikkat gerektiren önemli bir süreçtir. Bu rehber, **Boşanma Davası Nasıl Açılır** sorusuna yanıt arayanlar için temel adımları ve önemli noktaları özetlemiştir. Sürecin her aşamasında haklarınızı korumak ve doğru kararlar almak adına bilinçli hareket etmek, doğru hukuki adımları atmak ve profesyonel destek almak büyük önem taşır.\n\nUnutmayın ki her boşanma davası kendine özgü koşullar içerir ve hukuki süreç kişiye özel olarak şekillenir. Bu nedenle, somut durumunuza en uygun adımları belirlemek ve haklarınızı en iyi şekilde savunmak için mutlaka bir avukattan hukuki danışmanlık almanız tavsiye edilir.\n\n---\n\nBu içerik genel bilgilendirme amacıyla hazırlanmıştır; somut olay için hukuki danışmanlık alınmalıdır.",
   "bosanma-davasi-surerken-olum": "# Boşanma Davası Devam Ederken Eşlerden Biri Ölürse Ne Olur?\n\nEvlilik birliğinin temelden sarsılmasıyla açılan boşanma davaları, taraflar için zaten oldukça hassas ve yıpratıcı süreçlerdir. Ancak bu sürecin henüz tamamlanmadığı, yani boşanma kararının kesinleşmediği bir anda eşlerden birinin vefat etmesi, hukuki durumu tamamen değiştiren beklenmedik bir gelişmedir. Bu durum, hem davanın akıbeti hem de sağ kalan eşin hukuki statüsü, mirasçılık hakları ve mal paylaşımı gibi konularda önemli soruları beraberinde getirir. hukukportali.com olarak hazırladığımız bu makale, **kesinleşmemiş boşanma** davalarında eşlerden birinin ölümü halinde ortaya çıkan hukuki sonuçları genel bir çerçevede ele almayı amaçlamaktadır.\n\nBoşanma davası sürerken gerçekleşen bir ölüm, tarafların ve mirasçıların haklarını doğrudan etkileyen karmaşık bir tablo yaratır. Bu tür durumlarda, olayların doğru hukuki zeminde değerlendirilmesi, olası hak kayıplarının önüne geçilmesi için hayati öneme sahiptir. Avukat Ceren Sümer Cilli gibi alanında uzman hukukçular, bu hassas süreçlerde müvekkillerine doğru stratejilerle yol göstermenin önemine sıkça vurgu yapmaktadır.\n\n## Boşanma Davası Sürerken Ölümün Davaya Etkisi\n\nTürk Medeni Kanunu'na göre boşanma, kişiye sıkı sıkıya bağlı bir hak niteliğindedir. Bu nedenle, boşanma davası devam ederken eşlerden birinin vefat etmesi durumunda, dava konusu ortadan kalkar ve dava kendiliğinden düşer. Bu, mahkemenin boşanma kararı veremeyeceği ve evliliğin yasal olarak sona ermediği anlamına gelir.\n\nBoşanma davasının düşmesi, teknik olarak davanın konusuz kalması demektir. Yani, evlilik birliği ölümle sona erdiği için, boşanma ile sona erdirilmesi istenen bir evlilik kalmamıştır. Bu durumda mahkeme, \"davanın konusuz kalması nedeniyle karar verilmesine yer olmadığına\" şeklinde bir karar verir. Bu, davanın esastan reddedilmesi veya kabul edilmesi gibi bir sonuç doğurmaz; sadece yargılamanın amacının ortadan kalktığını belirtir.\n\n## Sağ Kalan Eşin Hukuki Statüsü ve Mirasçılık\n\nBoşanma davası kesinleşmeden eşlerden birinin ölümü halinde, sağ kalan eşin hukuki statüsü ve mirasçılık durumu en çok merak edilen konulardan biridir. Türk Medeni Kanunu'na göre, evlilik birliği ölümle sona erse dahi, boşanma kararı kesinleşmediği sürece sağ kalan eş, ölen eşin yasal mirasçısı olmaya devam eder. Bu durumun temel nedeni, boşanma kararının kesinleşmesiyle eş sıfatının sona ermesi ve mirasçılık hakkının kaybedilmesidir. Ancak karar kesinleşmediği için eş sıfatı devam etmektedir.\n\n### Mirasçılık Durumuna İlişkin Genel İlkeler\n\n1.  **Eş Sıfatının Korunması:** Boşanma davası devam ederken eşlerden birinin ölümü halinde, sağ kalan eşin \"eş\" sıfatı devam eder. Bu, onun miras hukukundaki konumunu doğrudan etkiler.\n2.  **Yasal Mirasçı Olma:** Türk Medeni Kanunu'na göre, sağ kalan eş, ölen eşin mirasçıları arasında yer alır. Miras payı, ölenin çocukları, anne-babası veya diğer yasal mirasçılarıyla birlikte mirasçı olup olmamasına göre değişiklik gösterir.\n3.  **Mal Paylaşımı Hakkı:** Sağ kalan eşin mirasçılık hakkının yanı sıra, evlilik birliği içinde edinilen mallara ilişkin mal rejimi tasfiyesi hakkı da mevcuttur. Bu hak, boşanma davasının düşmesinden bağımsız olarak talep edilebilir.\n\n## Kusur Tartışmalarının Mirasçılığa Etkisi\n\nBoşanma davasında eşlerin kusurları, davanın sonucunu, tazminat ve nafaka yükümlülüklerini belirlemede önemli bir rol oynar. Ancak boşanma davası kesinleşmeden ölüm gerçekleştiğinde, mirasçılık konusunda kusur tartışmalarının nasıl bir etki yaratacağı ayrı bir değerlendirme konusudur.\n\nTürk Medeni Kanunu'nun 181. maddesi, boşanma davası devam ederken ölen eşin mirasçılarının, sağ kalan eşin kusurlu olduğunu ispatlamaları halinde, sağ kalan eşin mirasçılık sıfatını kaybedebileceğini düzenler. Bu maddeye göre, eğer ölen eşin mirasçılarından herhangi biri, sağ kalan eşin daha ağır kusurlu olduğunu veya boşanmaya neden olan olaylarda kusurlu olduğunu kanıtlarsa, sağ kalan eşin mirasçı olamayacağı hükme bağlanmıştır.\n\nBu durum, özellikle çekişmeli boşanma davalarında büyük önem taşır. Ölen eşin mirasçıları, sağ kalan eşin mirasçılık hakkını ortadan kaldırmak amacıyla, boşanma davasındaki kusur iddialarını ayrı bir dava ile ileri sürebilirler. Bu süreç oldukça karmaşık olup, delillerin toplanması ve ispat yükünün yerine getirilmesi titiz bir çalışma gerektirir. Avukat Ceren Sümer Cilli, bu tür davalarda delillerin doğru şekilde değerlendirilmesinin ve hukuki sürecin hassasiyetle yürütülmesinin altını çizmektedir.\n\n## Mal Rejimi Tasfiyesi ve Boşanma Davası Arasındaki Fark\n\nBoşanma davası devam ederken eşlerden birinin ölümü, mal rejiminin tasfiyesi sürecini de etkiler. Ancak, boşanma davasının düşmesi, mal rejimi tasfiyesi hakkının ortadan kalktığı anlamına gelmez. Zira mal rejimi tasfiyesi, boşanma davasından ayrı ve bağımsız bir hukuki süreçtir.\n\nEvlilik birliği ölümle sona erdiğinde, eşler arasındaki mal rejimi de kendiliğinden sona erer ve tasfiyesi gerekir. Bu tasfiye, genellikle sağ kalan eş ile ölen eşin mirasçıları arasında gerçekleşir. Türk Medeni Kanunu'na göre, edinilmiş mallara katılma rejimi söz konusu ise, sağ kalan eşin katkı payı alacağı ve değer artış payı alacağı gibi hakları mirasçılık hakkından bağımsız olarak talep edilebilir.\n\n| Özellik                 | Boşanma Davası Devam Ederken Ölüm | Boşanma Davası Kesinleşmişken Ölüm |\n| :---------------------- | :-------------------------------- | :-------------------------------- |\n| **Davanın Akıbeti**     | Dava konusuz kalır ve düşer.     | Boşanma kararı geçerliliğini korur. |\n| **Eş Sıfatı**           | Sağ kalan eşin eş sıfatı devam eder. | Eş sıfatı sona ermiştir.         |\n| **Mirasçılık Hakkı**    | Sağ kalan eş yasal mirasçıdır.    | Sağ kalan eş yasal mirasçı değildir. |\n| **Kusur Tartışması**    | Mirasçılar tarafından mirasçılıktan çıkarma davası açılabilir. | İlgisizdir, mirasçılık zaten yoktur. |\n| **Mal Rejimi Tasfiyesi** | Mirasçılarla birlikte tasfiye edilir. | Boşanma ile birlikte tasfiye edilmiştir veya tasfiye davası devam eder. |\n\n## Dikkat Edilmesi Gereken Önemli Noktalar\n\n*   **Zaman Aşımı Süreleri:** Mirasçılık veya mal rejimi tasfiyesi ile ilgili hakların talep edilmesi için belirli zaman aşımı süreleri bulunmaktadır. Bu sürelerin kaçırılmaması, hak kayıplarının önlenmesi açısından kritik öneme sahiptir.\n*   **Delillerin Korunması:** Boşanma davası düşse dahi, özellikle kusur tartışmaları açısından toplanan delillerin (tanık ifadeleri, belgeler, uzman raporları vb.) muhafaza edilmesi ve gerektiğinde yeni bir davada kullanılması önemlidir.\n*   **Mirasçılık Belgesi:** Ölüm sonrası ilk adım, mirasçılık belgesinin alınmasıdır. Bu belge, yasal mirasçıların kimler olduğunu ve miras paylarını gösterir.\n*   **Vasiyetname:** Ölen eşin bir vasiyetnamesi varsa, bu vasiyetnamenin geçerliliği ve miras paylarını nasıl etkilediği ayrı bir hukuki değerlendirme gerektirir.\n*   **Hukuki Destek:** Bu tür karmaşık durumlar, genel hukuki değerlendirme çerçevesinde dahi birçok detayı barındırır. Her somut olayın kendine özgü koşulları olduğundan, profesyonel hukuki danışmanlık almak vazgeçilmezdir.\n\nBoşanma davası sürerken eşlerden birinin ölümü, hukuki süreçleri beklenmedik bir şekilde karmaşıklaştırabilir. Bu durumda, sağ kalan eşin ve diğer mirasçıların haklarını doğru bir şekilde koruyabilmek için, Türk Medeni Kanunu'nun ilgili hükümlerini ve Yargıtay'ın yerleşik içtihatlarını iyi bilen bir avukattan destek almak büyük önem taşır. Avukat Ceren Sümer Cilli gibi deneyimli hukukçular, bu tür hassas ve çok yönlü davalarda müvekkillerine kapsamlı bir hukuki rehberlik sunarak, sürecin doğru yönetilmesine yardımcı olmaktadır.\n\n## Sonuç\n\nBoşanma davası kesinleşmeden eşlerden birinin ölümü, hukuken önemli sonuçlar doğurur. Dava düşerken, sağ kalan eşin mirasçılık durumu ve mal paylaşımı gibi konular karmaşık bir hal alabilir. Bu gibi durumlarda hak kaybı yaşamamak adına, alanında uzman bir avukattan hukuki destek almak büyük önem taşımaktadır.\n\nBu içerik genel bilgilendirme niteliğindedir, somut olayın koşullarına göre hukuki değerlendirme değişebilir.\nAile hukuku, miras, mal paylaşımı ve gayrimenkul uyuşmazlıklarında hak kaybı yaşamamak için profesyonel hukuki destek alınması önemlidir.",
   "bosanma-davasinda-tanik-beyani-nasil-degerlendirilir": "Boşanma davalarında iddia edilen vakıfların ispatı, davanın yasal süreci ve sonucu açısından kritik bir rol oynamaktadır. Tarafların iddialarını somut delillerle desteklemesi gerekir ve bu süreçte [tanik beyani](/rehber/bosanma-davasinda-tanik-beyaninin-onemi) sıklıkla başvurulan ispat araçlarından biridir. Hukuk sistemimizde hâkim, tarafların sunduğu delilleri serbestçe değerlendirirken tanık anlatımlarına da belirli ölçütler çerçevesinde yaklaşır. Tanıkların mahkeme huzurunda yaptığı açıklamaların inandırıcılığı, tutarlılığı ve olayla doğrudan bağı, beyanın değerini belirleyen temel unsurlar arasında yer alır.\n\n## Boşanma Davalarında İspat Yükü ve Deliller\n\nMedeni Kanun gereğince boşanma davası açan taraf, iddia ettiği kusur veya vakıayı kanıtlamakla yükümlüdür. Şiddetli geçimsizlik, sadakatsizlik, ekonomik şiddet veya terk gibi gerekçelerle açılan davalarda her iddianın somut delillerle desteklenmesi beklenir. Yazılı belgeler, fotoğraflar, ses veya mesaj kayıtları gibi delillerin yanı sıra, olaylara şahit olan kişilerin bilgisine de başvurulur. \n\nİspat faaliyetinin temel amacı, hâkimin vicdani kanısına ulaşmasını sağlamaktır. Bu doğrultuda, [tanik beyani](/rehber/bosanma-davasinda-tanik-beyaninin-onemi) tek başına bir ispat vasıtası olabileceği gibi, diğer delillerle birlikte de değerlendirilebilir. Ancak her anlatımın mahkeme nezdinde aynı ağırlıkta kabul edilmediğini, beyanların belirli süzgeçlerden geçirildiğini bilmek önemlidir.\n\n## Tanık Beyanının Hukuki Değeri ve Hâkimin Takdir Yetkisi\n\nHukuk yargılamasında tanıklık, kişilerin duydukları, gördükleri veya bizzat bildikleri hususları mahkemeye aktarmasıdır. Hâkim, duruşmada dinlenen kişilerin anlatımlarını değerlendirirken tam bir takdir yetkisine sahiptir. Bu değerlendirme sürecinde şu unsurlar dikkate alınır:\n\n*   Tanığın beyanının samimiyeti ve tutarlılığı\n*   Anlatımların bizzat duyum veya görgüye dayanıp dayanmadığı\n*   Tanığın taraflarla olan yakınlık derecesi ve olası menfaat ilişkisi\n*   Duruşmadaki tavır ve tutumları\n*   İleri sürülen vakıaların zaman ve mekânla uyumlu olması\n\n### Duyuma Dayalı Beyanların Durumu\n\nMahkemelerde en sık karşılaşılan durumlardan biri, tanıkların bizzat şahit olmadıkları, başkalarından duydukları hususları aktarmasıdır. Hukuki terminolojide \" duyuma dayalı\" veya \"laf i güzafa\" dayanan bu tür açıklamalar, genellikle somut bir ispat aracı olarak kabul görmez. Hâkim, tarafların özel hayatına veya aralarındaki geçimsizliğe doğrudan tanıklık etmemiş kişilerin, \"öyle duymuştum\" şeklindeki ifadelerine dayanarak karar vermekten kaçınır. Bu nedenle, anlatımların görgüye dayalı olması ispat gücü açısından büyük önem taşır.\n\n### Soyut ve Genel İfadelerin Etkisi\n\n\"Geçinemiyorlardı\", \"eşi ona kötü davranıyordu\" gibi soyut, genel ve herhangi bir olaya dayanmayan ifadeler, hukuki açıdan tek başına yeterli delil kabul edilmemektedir. Bir anlatımın ispat niteliği taşıması için hangi olay hakkında, nerede, ne zaman ve nasıl bilgi sahibi olunduğunun somutlaştırılması gerekir. Hangi tarihte ne tür bir tartışma yaşandığını, şiddet iddiası varsa bunun nasıl gerçekleştiğini detaylıca aktarabilen beyanlar, mahkeme tarafından daha kıymetli görülmektedir.\n\n## Kimler Tanık Olabilir ve Kimlerin Beyanı Geçerlidir?\n\nHukuk Muhakemeleri Kanunu gereğince, ayırt etme gücüne sahip herkes tanıklık yapabilir. Tarafların akrabaları, çocukları veya yakın arkadaşları da tanık olarak dinlenebilir. Ancak yakınlık derecesi, anlatımların tarafsızlığı konusunda hâkimde bir kanaat oluşturur.\n\n*   **Akrabalık İlişkisi:** Aile bireyleri veya akrabalar tanık olarak dinlenebilir. Ancak akrabalık bağı, anlatımların inandırıcılığı değerlendirilirken titizlikle incelenir.\n*   **Çocukların Dinlenmesi:** Tarafların ortak çocuklarının tanık olarak dinlenmesi hassas bir konudur. Çocukların psikolojisinin korunması ve tarafsızlık unsuru göz önünde bulundurularak mahkemeler çocuk tanık beyanlarına temkinli yaklaşabilir.\n*   **Menfaat İlişkisi:** Dava sonucundan doğrudan menfaati olan veya taraflardan biriyle husumeti bulunan kişilerin aktardıkları bilgiler, hâkim tarafından şüpheyle karşılanabilir.\n\n### Tanıklıktan Çekinme Hakkı\n\nKanunda belirtilen bazı durumlarda kişilerin tanıklıktan çekinme hakkı bulunmaktadır. Tarafların yakın akrabaları, sır saklamakla yükümlü meslek mensupları (avukatlar, doktorlar vb.) belirli koşullar altında tanıklık yapmaktan kaçınabilirler. Bu kişilerin zorla tanık yapılması veya beyanlarının hukuka aykırı şekilde dosyaya yansıtılması mümkün değildir.\n\n## Çelişkili Beyanlar ve Beyanların Değiştirilmesi\n\nDava sürecinde dilekçelerde ileri sürülen iddialarla, duruşmada dinlenen kişilerin aktardıkları arasında çelişkiler bulunabilir. Aynı tarafın gösterdiği tanıkların birbiriyle çelişen ifadeler vermesi, beyanların ispat gücünü zayıflatır. Ayrıca, hazırlık aşamasında veya dilekçelerde yer alan bilgilerle duruşmadaki sözlü ifadelerin tutarlı olması beklenir. \n\nEğer anlatımlar arasında belirgin çelişkiler varsa, hâkim bu çelişkilerin giderilmesini isteyebilir ya da ilgili beyanlara itibar etmeyebilir. Çelişkili ifadeler, davanın seyrini doğrudan etkileyebileceğinden, duruşma öncesinde hukuki durumun doğru analiz edilmesi önem taşır.\n\nBoşanma sürecinde delil toplama ve tanık listesinin hazırlanması teknik bilgi gerektiren bir süreçtir. Sürecin usule uygun yürütülmesi ve hak kayıplarının önlenmesi adına alanında uzman bir avukattan hukuki destek almak faydalı olacaktır. Bu noktada Avukat Ceren Sümer Cilli, müvekkillerine boşanma hukuku alanında profesyonel danışmanlık ve temsil hizmeti sunarak sürecin hukuki çerçevede yürütülmesine katkı sağlamaktadır.\n\n## Sonuç\n\nBoşanma davalarında iddiaların ispatlanmasında tanık anlatımları önemli bir yere sahiptir; ancak bu beyanların soyut iddialardan öte, görgüye dayalı, tutarlı ve somut olaylarla desteklenmesi gerekir. Hâkimin serbest takdir yetkisi çerçevesinde değerlendirdiği bu anlatımlar, diğer delillerle birlikte davanın sonucunu etkileyebilir. Sürecin karmaşık yapısı ve usul kurallarının katılığı göz önüne alındığında, her somut olayın kendine özgü dinamiklerinin titizlikle incelenmesi tavsiye edilir.\n\nBu içerik genel bilgilendirme amacıyla hazırlanmıştır; somut olay için hukuki danışmanlık alınmalıdır.",
+  "bosanma-davasinda-tanik-beyaninin-hukuki-boyutu-ve-sureci": "Boşanma davalarında tarafların iddialarını ve savunmalarını ispatlaması süreç açısından büyük önem taşır. Medeni Kanun uyarınca taraflar, iddialarını her türlü delille ispat edebilirler; bu bağlamda **boşanma davasında tanık beyanı** ispat araçlarının başında gelir. Özellikle evlilik birliğinin temelinden sarsılması sebebiyle açılan çekişmeli boşanma davalarında, taraflar arasındaki geçimsizliği, kusurlu davranışları veya ortak hayatın çekilmez hal aldığını doğrudan gözlemleyen kişilerin ifadeleri hâkimin kanaat oluşturmasında belirleyici rol oynamaktadır.\n\n## Boşanma Davasında Tanık Delilinin Yeri ve Önemi\n\nHukukumuzda boşanma davaları kamu düzenini yakından ilgilendirdiği için hâkim delillerin toplanmasında ve değerlendirilmesinde resen araştırma ilkesine yaklaşan bir esneklikle hareket edebilir. [Boşanma davasında tanık beyanının önemi](/rehber/bosanma-davasinda-tanik-beyaninin-onemi), tarafların iddia ettiği vakıaların dış dünya ile nasıl bağdaştığını göstermesi bakımından büyüktür.\n\nTanıklar, tarafların evlilik birliği içerisindeki yaşantılarına, kavgalarına, birbirlerine karşı tutumlarına veya ekonomik ve sosyal durumlarına tanıklık etmiş kişilerdir. Ancak her beyan mahkeme nezdinde aynı ağırlıkta kabul edilmez. Hâkimin bir tanık ifadesine itibar etmesi için beyanın içeriği, zamanı, tutarlılığı ve hayatın olağan akışına uygunluğu titizlikle incelenir. Bu süreçte [boşanma davasında tanık beyanı nasıl değerlendirilir](/rehber/bosanma-davasinda-tanik-beyani-nasil-degerlendirilir) sorusunun yanıtı, yargılama pratiği açısından rehber niteliğindedir.\n\n### Hâkimin Tanık Beyanlarını Değerlendirme Kriterleri\n\nYargılama makamı, tanık anlatımlarını tartarken birtakım objektif ölçütler kullanır. Bu kriterler, tanık beyanının hükme esas alınıp alınmayacağını belirler:\n\n*   **Doğrudan Bilgi Sahibi Olma:** Tanık, olayı kulaktan duyma bilgilerle (duyuma dayalı - söylenti tanıklığı) değil, kendi duyu organlarıyla doğrudan algılamış olmalıdır. \"Bana öyle söylediler\" şeklindeki beyanlar kural olarak tek başına hükme esas alınmaz.\n*   **Samimiyet ve Tutarsızlık:** Tanığın ifadelerinde çelişkiler bulunup bulunmadığı, kendi içinde tutarlı olup olmadığı incelenir. \n*   **Tarafsızlık:** Tanığın taraflardan biriyle olan yakınlık derecesi (akrabalık, düşmanlık, ekonomik bağımlılık vb.) tarafsızlığını gölgeleyip gölgelemediği yönünden değerlendirilir. Ancak sadece akraba olmak tanıklığı tek başına geçersiz kılmakla birlikte, beyanın değerlendirilmesinde daha ihtiyatlı yaklaşılmasına neden olabilir.\n*   **Zaman ve Yer Uyumu:** Beyan edilen olayların, dava dilekçesinde ileri sürülen iddialarla ve zaman çizgisiyle uyumlu olması gerekir.\n\n## Tanık Dinletme Süreci ve Usulü\n\nBoşanma davası açılırken veya cevap dilekçesi sunulurken dayanılan deliller arasında tanıkların isim ve adres bilgileri ile hangi konularda tanıklık yapacakları açıkça belirtilmelidir. Mahkeme, ön inceleme duruşmasında delillerin ibrazı için taraflara kesin süre verir.\n\nDuruşma günü geldiğinde tanıklar mahkeme salonunda hazır bulundurulur veya tebligat yoluyla çağrılır. Tanıklar dinlenmeden önce yemin ederler; gerçeğe aykırı beyanda bulunmanın Türk Ceza Kanunu kapsamında hukuki ve cezai yaptırımları olduğu hatırlatılır. Hâkim ve taraf vekilleri tanığa sorular yöneltebilir. Karşı tarafın tanığa soru sorma (çapraz sorgu benzeri) hakkı, adil yargılanma hakkının temel unsurlarından biridir.\n\n## Tanık Beyanları ile Diğer Delillerin Uyumu\n\nTanık beyanları tek başına soyut iddialardan ibaret kalmamalı, dosyadaki diğer delillerle desteklenmelidir. Örneğin, sadakatsizlik, ekonomik şiddet veya fiziksel şiddet iddialarında tanık beyanları yol gösterici olsa da, bu beyanların [boşanma davalarında telefon kayıtları analizi ve hukuki değeri](/analizler/bosanma-davalarinda-telefon-kayitlari-analizi-ve-hukuki-degeri) gibi somut dijital verilerle veya [boşanma davasında telefon kayıtları delil niteliği](/analizler/bosanma-davasinda-telefon-kayitlari-delil-niteligi) taşıyan belgelerle uyumlu olması davanın seyrini doğrudan etkileyebilir. Benzer şekilde, [boşanma davasında telefon kayıtları delil kabul edilir mi](/analizler/bosanma-davasinda-telefon-kayitlari-delil-kabul-edilir-mi) tartışmaları da tanık anlatımlarının ispat gücünü tamamlayıcı niteliktedir.\n\nHukuki süreçlerin karmaşık yapısı, delillerin sunumu ve tanık ifadelerinin hukuki süzgeçten geçirilmesi sırasında hak kayıplarının önlenmesi adına alanında uzman bir hukukçudan destek almak önem taşır. Bu aşamada Avukat Ceren Sümer Cilli, boşanma hukukunun dinamiklerine uygun olarak müvekkillerine şeffaf ve hukuki çerçevede rehberlik etmektedir.\n\n## Sonuç\n\nBoşanma davalarında tanık beyanı, kusur tespiti ve boşanma kararı verilmesinde en temel ispat araçlarından biridir. Ancak bu beyanların hukuka uygun elde edilmiş olması, doğrudan bilgiye dayanması ve diğer delillerle desteklenmesi şarttır. Usulüne uygun yapılmayan veya soyut kalan beyanlar davanın sonucunu olumsuz etkileyebilir. Bu nedenle her somut olayın kendi içinde değerlendirilmesi gerekmektedir.\n\nBoşanma sürecinde delil listesinin hazırlanması, tanık beyanlarının hukuki analizi ve dava stratejisinin belirlenmesi için bir aile hukuku avukatından profesyonel danışmanlık alabilirsiniz.\n\nBu içerik genel bilgilendirme amacıyla hazırlanmıştır; somut olay için hukuki danışmanlık alınmalıdır.",
   "bosanma-davasinda-tanik-beyaninin-onemi": "Boşanma davaları, hayatın en zorlu süreçlerinden biri olabilir ve bu süreçte iddiaların ispatı büyük önem taşır. Medeni Kanunumuzda belirtilen boşanma sebeplerinin varlığını ortaya koymak için çeşitli deliller kullanılır. Bu deliller arasında tanık beyanları, özellikle taraflar arasındaki olayların doğrudan gözlemcisi olabilecek üçüncü kişilerin ifadeleri, davanın seyrini etkileyen kritik bir rol oynar. Peki, **boşanma davasında tanık beyanı** ne anlama gelir, hukuki değeri nedir ve mahkemeler tarafından nasıl değerlendirilir? Bu rehber, tanık beyanlarının boşanma davalarındaki yerini, kimlerin tanık olabileceğini ve bu beyanların ispat gücünü detaylı bir şekilde açıklamayı amaçlamaktadır.\n\n## Boşanma Davasında Tanık Beyanının Hukuki Niteliği\n\nTürk Medeni Kanunu (TMK) ve Hukuk Muhakemeleri Kanunu (HMK), boşanma davalarında delil serbestisi ilkesini benimsemiştir. Bu ilke gereğince, kanunda aksi belirtilmedikçe her türlü delil, bir boşanma sebebinin varlığını ispatlamak için kullanılabilir. Tanık beyanları da bu kapsamda değerlendirilen önemli delil türlerinden biridir. Tanıklar, davaya konu olayları doğrudan duyan, gören veya bilen kişilerdir. Onların mahkeme huzurunda verdikleri ifadeler, hâkimin olayın gerçekliğini anlamasına ve tarafların iddialarını değerlendirmesine yardımcı olur.\n\nAncak tanık beyanları, Hukuk Muhakemeleri Kanunu'na göre \"takdiri delil\" niteliğindedir. Bu, hâkimin tanık beyanlarını diğer delillerle birlikte serbestçe değerlendireceği anlamına gelir. Hâkim, tanığın güvenilirliğini, beyanlarının tutarlılığını, diğer delillerle uyumunu ve olayın gelişimine olan katkısını dikkate alarak bir sonuca varır. Tek başına bir tanık beyanı, özellikle başka destekleyici delil yoksa, boşanma kararı için her zaman yeterli olmayabilir.\n\n## Kimler Tanık Olabilir?\n\nBoşanma davasında tanık olabilecek kişiler, olaya ilişkin bilgi sahibi olan üçüncü şahıslardır. Genellikle, evlilik birliği içindeki sorunlara veya boşanma sebeplerine doğrudan tanıklık etmiş kişiler tanık olarak gösterilir. Bu kişiler şunları içerebilir:\n\n*   **Aile Üyeleri:** Eşlerin anne, baba, kardeş gibi yakın akrabaları, olayın gelişimine dair bilgi sahibi olabilirler. Ancak akrabalık derecesi, tanık beyanının objektifliğini etkileyebileceği endişesiyle mahkemece daha dikkatli değerlendirilebilir.\n*   **Komşular:** Eşlerin yaşadığı yerde, evlilik birliği içindeki sorunlara veya davranışlara tanık olmuş komşular.\n*   **Arkadaşlar ve İş Arkadaşları:** Eşlerin sosyal çevresinden veya iş hayatından, boşanma sebeplerine ilişkin bilgi sahibi olan kişiler.\n*   **Çocuklar:** Çocukların tanıklığı son derece hassas bir konudur. Çocukların üstün yararı ilkesi gereği, genellikle doğrudan tanık olarak dinlenmeleri tercih edilmez. Ancak istisnai durumlarda, pedagog veya uzman eşliğinde, yaş ve olgunluk düzeyleri dikkate alınarak beyanlarına başvurulabilir. Bu durum, çocuğun ruh sağlığını olumsuz etkilemeyecek şekilde ve son çare olarak değerlendirilmelidir.\n\n### Tanık Olması Sakıncalı Kişiler ve İstisnaları\n\nHukuk Muhakemeleri Kanunu'nda bazı kişilerin tanıklık yapmaktan çekinme hakkı veya tanıklık yapma yasağı bulunmaktadır. Bu durumlar, genellikle kişisel ilişkilerin veya mesleki sırların korunması amacını taşır:\n\n*   **Yakın Akrabalar:** HMK madde 248'e göre, taraflardan birinin nişanlısı, evlilik bağı kalmasa bile eşi, kan veya kayın hısımlığından üstsoy veya altsoyu, üçüncü derece dahil olmak üzere kan veya ikinci derece dahil olmak üzere kayın hısımları tanıklıktan çekinebilirler. Bu kişiler, tanıklık yapmaya zorlanamazlar. Ancak çekinme haklarını kullanmaz ve tanıklık yapmayı kabul ederlerse, beyanları delil olarak değerlendirilir.\n*   **Meslek Sırrı Sahipleri:** HMK madde 250'ye göre, kanun gereği sır saklaması gereken kişiler (örneğin avukatlar, doktorlar, eczacılar, mali müşavirler), bu sırları öğrenmelerini sağlayan mesleki ilişkileri hakkında tanıklık yapmaktan çekinebilirler.\n*   **Sır Saklama Borcu Olanlar:** Devlet sırrı niteliğindeki bilgiler veya özel hayatın gizliliğini ihlal eden durumlar hakkında tanıklık yapma konusunda da sınırlamalar veya çekinme hakları bulunabilir.\n\nBu durumlar, tanık beyanlarının elde ediliş sürecinde ve değerlendirilmesinde önemli hukuki ayrıntılar içerir.\n\n## Tanık Beyanlarının Değerlendirilmesi ve İspat Gücü\n\nMahkeme, tanık beyanlarını değerlendirirken birçok faktörü göz önünde bulundurur. Bu değerlendirme, tanığın güvenilirliğini, beyanlarının doğruluğunu ve davanın bütününe olan katkısını belirlemeyi amaçlar:\n\n*   **Tutarlılık:** Tanığın beyanlarının kendi içinde ve diğer tanıkların beyanlarıyla ne kadar tutarlı olduğu önemlidir. Çelişkili ifadeler, tanığın güvenilirliğini zedeleyebilir.\n*   **Objektiflik:** Tanığın taraflardan birine olan yakınlığı veya menfaati, beyanlarının objektifliğini etkileyebilir. Hâkim, bu durumu göz önünde bulundurarak beyanlara ağırlık verir.\n*   **Doğrudan Bilgi:** Tanığın olayı doğrudan gözlemleyip gözlemlemediği, duyum veya tahminlere dayalı bilgi verip vermediği kritiktir. Doğrudan gözleme dayalı beyanlar daha değerli kabul edilir.\n*   **Detay ve Açıklık:** Tanığın olayları ne kadar detaylı ve açık bir şekilde anlattığı, beyanlarının inandırıcılığını artırır.\n*   **Diğer Delillerle Uyumu:** Tanık beyanları, sadece kendi başına değil, diğer delillerle birlikte bir bütün olarak değerlendirilir. Örneğin, [boşanma davalarında telefon kayıtları delil olarak kullanıldığında](analizler/bosanma-davasinda-telefon-kayitlari-delil-olarak-kullanimi), tanık beyanları bu kayıtları destekleyici veya açıklayıcı nitelikte olabilir. [Telefon kayıtlarının delil gücü](analizler/bosanma-davalarinda-telefon-kayitlarinin-delil-gucu) ile tanık beyanları birleştiğinde ispat kuvveti artabilir. Benzer şekilde, [telefon kayıtlarının hukuki değeri ve gizlilik ilkeleri](analizler/bosanma-davasinda-telefon-kayitlari-delil-degeri-gizlilik) dikkate alınarak sunulan bu tür dijital deliller, tanık ifadeleriyle pekiştirildiğinde davanın ispatı açısından daha güçlü bir zemin oluşturur.\n\nMahkeme, tanık beyanlarını \"müşterek ve mütemmim delil\" olarak kabul eder. Yani, genellikle tek başına boşanma kararı için yeterli olmasa da, diğer delillerle (yazılı belgeler, fotoğraflar, banka kayıtları, [telefon kayıtlarının ispat gücü ve koşulları](analizler/bosanma-davasinda-telefon-kayitlari-ispat-gucu-kosullari) gibi dijital kanıtlar) birleştiğinde davanın ispatına önemli katkı sağlar. Özellikle [boşanma davalarında telefon kayıtları analizinin hukuki değeri](analizler/bosanma-davalarinda-telefon-kayitlari-analizi-ve-hukuki-degeri) gibi karmaşık delillerin yorumlanmasında tanık beyanları yol gösterici olabilir.\n\n### Güvenilir Tanık Beyanının Özellikleri\n\nGüvenilir bir tanık beyanı, genellikle şu özellikleri taşır:\n\n*   **Doğrudan Bilgi Sahibi Olma:** Tanığın, dava konusu olayları bizzat görmesi veya duyması.\n*   **Tutarlı ve Çelişkisiz Olma:** Beyanların hem kendi içinde hem de diğer delillerle uyumlu olması.\n*   **Tarafsızlık:** Tanığın, davanın taraflarından birine karşı belirgin bir menfaat veya düşmanlık beslememesi.\n*   **Detaylı Anlatım:** Olayları yeterince detaylı ve anlaşılır bir şekilde ifade etmesi.\n\nBu özellikler, hâkimin tanık beyanlarına ne kadar ağırlık vereceğini belirlemede temel kriterlerdir.\n\n## Tanık Beyanının Boşanma Sebepleri Açısından Önemi\n\nBoşanma davalarında tanık beyanları, Türk Medeni Kanunu'nda yer alan özel ve genel boşanma sebeplerinin ispatında hayati rol oynar.\n\n*   **Zina (TMK m. 161):** Eşlerden birinin evlilik dışı cinsel ilişki yaşadığına dair doğrudan tanıklıklar veya dolaylı ancak güçlü emareleri gösteren tanık beyanları.\n*   **Hayata Kast, Pek Kötü Muamele veya Onur Kırıcı Davranış (TMK m. 162):** Fiziksel şiddet, hakaret, tehdit gibi olaylara doğrudan tanık olan kişilerin ifadeleri.\n*   **Terk (TMK m. 164):** Eşlerden birinin evi terk ettiğini, geri dönme çağrılarına uymadığını gösteren tanık beyanları.\n*   **Akıl Hastalığı (TMK m. 165):** Eşlerden birinin akıl hastalığı nedeniyle ortak hayatın çekilmez hale geldiğini gösteren, hastalığın seyrine veya etkilerine tanık olan kişilerin (özellikle sağlık çalışanı olmayan ancak hastalığın günlük hayattaki yansımalarını gören) ifadeleri (ancak bu durumda asıl delil tıbbi rapordur).\n*   **Evlilik Birliğinin Temelden Sarsılması (TMK m. 166/1):** En sık karşılaşılan boşanma sebebidir. Eşler arasındaki geçimsizlik, tartışmalar, güven sarsıcı davranışlar, ilgisizlik gibi evlilik birliğini çekilmez hale getiren olaylara tanık olan kişilerin beyanları bu durumda büyük önem taşır. Örneğin, eşlerden birinin sürekli olarak diğerine kötü davrandığına, hakaret ettiğine, eve geç geldiğine veya çocuklarla ilgilenmediğine dair tanıklıklar.\n\nTanık beyanları, özellikle taraflar arasındaki özel alanda gerçekleşen olayların dışarıya yansıyan yönlerini aydınlatmada kritik bir araçtır.\n\n## Tanıkların Dinlenmesi Süreci\n\nBoşanma davasında tanıkların dinlenmesi belirli bir usule tabidir:\n\n1.  **Tanık Listesi Sunma:** Davanın başında veya hâkimin belirlediği süre içinde, taraflar tanık olarak dinletmek istedikleri kişilerin ad, soyadı ve adreslerini içeren bir tanık listesini mahkemeye sunarlar. Bu liste, tanıkların hangi konuda dinleneceklerini de içerebilir.\n2.  **Tebligat:** Mahkeme, tanık listesinde belirtilen kişilere duruşma günü ve saatini bildiren tebligat gönderir. Tebligatta, tanıklık yapmanın yasal bir zorunluluk olduğu ve mazeretsiz gelmeyenlere uygulanabilecek yaptırımlar belirtilir.\n3.  **Duruşmada Dinlenme:** Tanıklar, duruşmada hâkim tarafından dinlenir. Kural olarak, bir tanık dinlenirken diğer tanıklar duruşma salonunda bulunmazlar. Bu, tanıkların birbirlerinin ifadelerinden etkilenmemesini sağlamak içindir.\n4.  **Yemin:** Tanıklar, dinlenmeden önce doğruyu söyleyeceklerine dair yemin ederler. Yalan yere tanıklık, Türk Ceza Kanunu'na göre suç teşkil eder.\n5.  **Sorgulama:** Hâkim, tanığa dava konusu olaylarla ilgili bildiklerini sorar. Ardından, tarafların avukatları da tanığa çapraz sorgu yapabilirler. Bu sorgulama, tanık beyanlarının doğruluğunu ve tutarlılığını test etmeyi amaçlar.\n6.  **Beyanların Kayda Geçirilmesi:** Tanık beyanları duruşma tutanağına eksiksiz olarak geçirilir ve tanığa okutularak imzalatılır.\n\nBoşanma davalarında delillerin doğru ve eksiksiz bir şekilde sunulması, hukuki sürecin etkin yönetimi ve müvekkil haklarının korunması açısından büyük önem taşır. Özellikle tanık beyanlarının hazırlanması, tanıkların doğru sorularla yönlendirilmesi ve beyanlarının diğer delillerle uyumunun sağlanması gibi konularda deneyimli bir avukattan destek almak, davanın olumlu sonuçlanması adına kritik olabilir. Bu karmaşık süreçte profesyonel hukuki danışmanlık almak için Avukat Ceren Sümer Cilli ile iletişime geçerek, davanıza özel bir yol haritası belirleyebilirsiniz.\n\n## Sonuç\n\nBoşanma davasında tanık beyanları, tarafların iddialarını desteklemek ve mahkemeyi ikna etmek adına güçlü bir delil türüdür. Ancak tanık beyanlarının tek başına yeterli olmayabileceği, diğer delillerle desteklenmesi gerektiği unutulmamalıdır. Mahkemeler, tanıkların güvenilirliğini, beyanlarının tutarlılığını ve olaya ilişkin doğrudan bilgilerini dikkate alarak bir değerlendirme yapar. Bu nedenle, boşanma davasında tanık göstermeyi düşünen tarafların, tanık seçimini titizlikle yapması ve beyanlarının davanın genel seyrine nasıl katkı sağlayacağını iyi analiz etmesi önemlidir.\n\nBoşanma davaları, hukuki bilgi birikimi ve deneyim gerektiren hassas süreçlerdir. Tanık beyanları da dahil olmak üzere tüm delillerin doğru bir şekilde toplanması, sunulması ve değerlendirilmesi, davanın sonucu üzerinde belirleyici bir etkiye sahiptir. Bu süreçte profesyonel hukuki destek almak, hak kaybı yaşanmaması ve en sağlıklı sonucun elde edilmesi açısından büyük önem taşır.\n\nBu içerik genel bilgilendirme amacıyla hazırlanmıştır; somut olay için hukuki danışmanlık alınmalıdır.",
   "bosanma-davasinda-telefon-kayitlari-delil-degeri-gizlilik": "## Giriş\n\nBoşanma davaları, evlilik birliğinin sona ermesiyle birlikte taraflar arasında birçok hukuki ve duygusal sürecin yaşandığı karmaşık davalardır. Bu süreçte, evlilik birliğinin temelden sarsıldığını, zina veya terk gibi özel boşanma sebeplerinin varlığını ispatlamak amacıyla çeşitli deliller ileri sürülebilir. Günümüz iletişim çağında, telefonlar ve dijital iletişim araçları hayatımızın ayrılmaz bir parçası haline geldiğinden, bu araçlar üzerinden yapılan konuşmalar, gönderilen mesajlar veya kaydedilen görüntüler de boşanma davalarında delil olarak kullanılma potansiyeli taşımaktadır. Ancak telefon kayıtlarının delil değeri ve kabul edilebilirliği, hukukun temel ilkelerinden olan özel hayatın gizliliği ve hukuka aykırı delil yasağı çerçevesinde değerlendirilmesi gereken hassas bir konudur. Bu yazımızda, boşanma davalarında telefon kayıtlarının hangi koşullarda delil olarak kabul edilebileceğini, özel hayatın gizliliği ilkesiyle nasıl dengelendiğini ve bu kayıtların ispat gücünü detaylı bir şekilde inceleyeceğiz.\n\n## Boşanma Davasında Telefon Kayıtlarının Yeri ve Önemi\n\nBoşanma davalarında temel amaç, evlilik birliğinin çekilmez hale geldiğini veya kanunda sayılan özel boşanma sebeplerinden birinin gerçekleştiğini ispatlamaktır. Telefon kayıtları, eşlerden birinin sadakat yükümlülüğüne aykırı davranışlarını, şiddet eylemlerini, hakaretlerini, ekonomik durumuyla ilgili gerçek dışı beyanlarını veya evlilik birliğini zedeleyen diğer eylemlerini ortaya koymak amacıyla kullanılabilir. Örneğin, bir eşin üçüncü bir kişiyle yaptığı mesajlaşmalar veya telefon konuşmaları, zina veya güven sarsıcı davranışlar gibi boşanma sebeplerinin ispatında önemli bir rol oynayabilir.\n\nTelefon kayıtları, özellikle başka türlü ispatı zor olan durumlarda, olayların oluş şeklini, tarafların niyetini ve evlilik birliğinin hangi sebeplerle sarsıldığını anlamak için güçlü birer araç olabilir. Bu kayıtlar, mahkeme nezdinde somut olaylara ilişkin iddiaların doğruluğunu destekleyerek yargıcın karar verme sürecine katkı sağlayabilir. Ancak bu kayıtların delil olarak kullanılabilmesi için hukuka uygun yollarla elde edilmiş olması ve belirli şartları taşıması zorunludur.\n\n## Hukuka Uygun Delil Elde Etme İlkesi\n\nTürk hukukunda, delillerin hukuka uygun yollarla elde edilmesi temel bir ilkedir. Hukuk Muhakemeleri Kanunu (HMK) uyarınca, hukuka aykırı olarak elde edilen deliller, mahkeme tarafından dikkate alınamaz. Bu ilke, Anayasa'da güvence altına alınan özel hayatın gizliliği, haberleşme hürriyeti ve kişisel verilerin korunması gibi temel hakların ihlal edilmemesini amaçlar.\n\nTelefon kayıtlarının boşanma davasında delil olarak kabul edilebilmesi için, bu kayıtların elde ediliş biçimi büyük önem taşır. Eğer bir eş, diğer eşin rızası olmaksızın, hukuka aykırı yöntemlerle (örneğin, telefonunu izinsiz karıştırmak, casus yazılım kullanmak, dinleme cihazı yerleştirmek gibi) elde ettiği kayıtları delil olarak sunarsa, bu deliller genellikle mahkeme tarafından reddedilir. Dahası, bu tür eylemler, Türk Ceza Kanunu (TCK) kapsamında \"özel hayatın gizliliğini ihlal\" (TCK 134), \"haberleşmenin gizliliğini ihlal\" (TCK 132) veya \"kişisel verilerin kaydedilmesi\" (TCK 135) gibi suçları oluşturabilir ve delili sunan kişi hakkında cezai soruşturma açılmasına neden olabilir.\n\nBu nedenle, boşanma davasında telefon kayıtlarını delil olarak sunmayı düşünen bir tarafın, bu kayıtları elde etme yönteminin hukuka uygunluğunu dikkatle değerlendirmesi gerekmektedir. Hukuka aykırı elde edilen delillerin sunulması, davanın seyrini olumsuz etkileyebileceği gibi, delili sunan taraf için ciddi hukuki sonuçlar doğurabilir. [Boşanma davalarında telefon kayıtlarının hukuki değeri](/analizler/bosanma-davalarinda-telefon-kayitlarinin-hukuki-degeri) konusunda detaylı bilgi edinmek, sürecin doğru yönetilmesi açısından kritik öneme sahiptir.\n\n## Telefon Kayıtlarının Türleri ve Delil Değeri\n\nBoşanma davalarında gündeme gelebilecek telefon kayıtları farklı türlerde olabilir ve her birinin delil değeri ve kabul edilme koşulları kendine özgü farklılıklar gösterir.\n\n### Ses Kayıtları ve Video Kayıtları\n\nBir eşin, diğer eşle veya üçüncü bir kişiyle yaptığı konuşmaları gizlice kaydetmesi durumu, hukuken en tartışmalı alanlardan biridir. Genel kural olarak, bir konuşmanın taraflarından birinin rızası olmaksızın kaydedilmesi, haberleşmenin gizliliğini ihlal suçu teşkil eder. Ancak Yargıtay'ın bazı kararlarında, bir tarafın kendisine yöneltilen bir suçlamayı ispatlamak veya kendisine yönelik bir saldırıyı önlemek amacıyla, kendisinin de tarafı olduğu bir konuşmayı kaydetmesi, \"hukuka aykırı delil\" niteliğinde olsa bile, başka türlü ispat imkanının bulunmadığı istisnai durumlarda delil olarak kabul edilebileceğine dair emsal teşkil eden yaklaşımlar sergilediği görülmüştür (ancak bu çok dar bir istisnadır ve her olaya uygulanamaz). Bu durum genellikle \"sürpriz tanık\" prensibi olarak adlandırılır. Ancak bu istisna, özel hayatın gizliliği ilkesinin çok geniş bir şekilde ihlal edildiği durumları kapsamaz ve her somut olayın kendine özgü koşullarına göre değerlendirilir.\n\nÖnemli olan, kaydın \"kendiliğinden\" mi oluştuğu (örneğin, bir güvenlik kamerası kaydı, eşin kendi telefonuna bırakılan sesli mesaj) yoksa aktif olarak ve gizlice mi yapıldığıdır. Kendiliğinden oluşan ve özel hayatın gizliliğini doğrudan ihlal etmeyen kayıtlar, hukuka uygun kabul edilme ihtimali daha yüksektir.\n\n### Mesaj Kayıtları (SMS, WhatsApp, Diğer Uygulamalar)\n\nSMS, WhatsApp, Telegram, Instagram DM gibi çeşitli platformlar üzerinden yapılan yazışmalar, boşanma davalarında en sık karşılaşılan delil türlerinden biridir. Bu mesajların delil olarak kabul edilebilirliği, yine elde ediliş biçimine bağlıdır.\n\n*   **Kendi telefonundan alınan mesajlar:** Bir eşin kendi telefonunda bulunan mesajları (örneğin, diğer eşle veya üçüncü bir kişiyle yaptığı yazışmalar) ekran görüntüsü alarak veya çıktısını alarak sunması genellikle hukuka uygun kabul edilir. Zira bu mesajlar, ilgili eşin kendi haberleşme kayıtlarıdır ve özel hayatın gizliliğini ihlal etmez.\n*   **Diğer eşin telefonundan elde edilen mesajlar:** Bir eşin, diğer eşin rızası olmaksızın onun telefonuna erişerek (şifresini kırarak, izinsiz alarak vb.) elde ettiği mesajlar, hukuka aykırı delil niteliğindedir ve özel hayatın gizliliğini ihlal suçu teşkil eder. Bu tür deliller genellikle mahkeme tarafından reddedilir.\n*   **Mesajların gerçekliği (sıhhati):** Sunulan mesajların içeriğinin değiştirilmemiş, manipüle edilmemiş ve gerçeği yansıttığı konusunda şüphe oluşması durumunda, mahkeme bu konuda bilirkişi incelemesi talep edebilir.\n\n[Boşanma davalarında telefon kayıtlarının delil gücü](/analizler/bosanma-davalarinda-telefon-kayitlarinin-delil-gucu) ve [boşanma davasında telefon kayıtları delil kabul edilir mi](/analizler/bosanma-davasinda-telefon-kayitlari-delil-kabul-edilir-mi) sorularına yanıt ararken, mesaj kayıtlarının bu incelikleri göz önünde bulundurulmalıdır.\n\n### Arama Kayıtları (Telefon Trafiği)\n\nTelefon operatörlerinden alınan arama kayıtları, hangi numaraların ne zaman ve ne kadar süreyle arandığına dair bilgileri içerir. Bu kayıtlar, iletişimin içeriğini değil, sadece iletişim trafiğini gösterir. Bir eşin, diğer eşin belirli bir numarayla anormal sıklıkta veya uzun süreli iletişim kurduğunu ispatlamak amacıyla bu kayıtları talep etmesi mümkündür.\n\nArama kayıtları, mahkeme kararıyla operatörlerden resmen talep edilebilir. Mahkeme, davanın seyrine ve delilin gerekliliğine göre bu yönde bir karar verebilir. Bu kayıtlar, özellikle zina veya güven sarsıcı davranış iddialarını desteklemek için kullanılabilir. Örneğin, bir eşin sık sık üçüncü bir kişiyle iletişim kurduğunun tespiti, evlilik birliğinin sarsılmasına yönelik bir emare olarak değerlendirilebilir.\n\n## Özel Hayatın Gizliliği ve Delil Serbestisi Dengesi\n\nBoşanma davalarında telefon kayıtlarının delil olarak değerlendirilmesi, Anayasa'da güvence altına alınan özel hayatın gizliliği hakkı ile medeni yargılamadaki delil serbestisi ilkesi arasında hassas bir denge kurulmasını gerektirir. Türk Medeni Kanunu'nun 166. maddesi uyarınca boşanma kararı verilebilmesi için evlilik birliğinin temelden sarsıldığının ispatı şarttır. Bu ispat, her türlü delille yapılabileceği gibi, delillerin hukuka uygun olması zorunluluğu da vardır.\n\nYargıtay, bu konudaki yaklaşımında, özel hayatın gizliliğinin mutlak bir hak olmadığını, ancak ancak çok istisnai durumlarda ve başka türlü ispat imkanının bulunmadığı hallerde sınırlanabileceğini belirtmektedir. Özellikle, bir eşin diğer eşin özel hayatına ilişkin bilgileri, kendi rızası olmaksızın ve hukuka aykırı yollarla elde etmesi durumunda, bu delillerin mahkemece kabul edilmemesi esastır. Hukuka aykırı elde edilen delillerin kabul edilmesi, hem Anayasa'ya hem de uluslararası sözleşmelere aykırılık teşkil eder.\n\nAncak, Yargıtay'ın bazı kararlarında, evlilik birliği devam ederken eşlerin birbirlerinin özel hayatına ilişkin bazı bilgilere ulaşmasının, üçüncü kişilerin özel hayatına müdahale gibi değerlendirilemeyeceği, özellikle evlilik birliğinin sarsılmasına neden olan olayların ispatı için gerekli olduğu durumlarda, delilin elde ediliş biçimi hukuka aykırı olsa bile, bu delilin değerlendirilebileceğine dair istisnai yaklaşımlar da mevcuttur. Bu durum, genellikle \"suç işlemek amacıyla veya başka bir şekilde elde edilen delillerin mutlak surette reddedilmeyeceği\" prensibiyle açıklanır. Ancak bu istisnalar çok dar kapsamlıdır ve her olaya uygulanmaz. [Boşanma davasında telefon kayıtlarının delil değeri ve sınırları](/analizler/bosanma-davasinda-telefon-kayitlarinin-delil-degeri-ve-sinirlari) bu dengeyi daha iyi anlamak için önemlidir.\n\n## Hukuka Aykırı Elde Edilen Delillerin Akıbeti\n\nYukarıda da belirtildiği üzere, hukuka aykırı yollarla elde edilen telefon kayıtları, boşanma davasında delil olarak kullanılamaz. Örneğin, bir eşin diğer eşin telefonuna casus yazılım yükleyerek, şifresini kırarak veya izinsiz bir şekilde telefonunu inceleyerek elde ettiği mesajlar, ses kayıtları veya fotoğraflar, mahkeme tarafından reddedilir. Bu tür eylemler, yalnızca delilin geçersizliğine yol açmakla kalmaz, aynı zamanda Türk Ceza Kanunu kapsamında ciddi suçlar teşkil eder.\n\n*   **Haberleşmenin Gizliliğini İhlal (TCK 132):** Kişiler arasındaki haberleşmenin içeriğini ifşa etmek veya haberleşmeyi dinlemek/kaydetmek.\n*   **Özel Hayatın Gizliliğini İhlal (TCK 134):** Kişilerin özel hayatının gizliliğini ihlal eden görüntü veya sesleri kaydetmek veya ifşa etmek.\n*   **Kişisel Verilerin Kaydedilmesi (TCK 135):** Hukuka aykırı olarak kişisel verileri kaydetmek.\n*   **Verileri Hukuka Aykırı Olarak Verme veya Ele Geçirme (TCK 136):** Kişisel verileri hukuka aykırı olarak bir başkasına vermek, yaymak veya ele geçirmek.\n\nBu suçların cezaları hapis cezasını gerektirebilir. Bu nedenle, boşanma davasında delil elde etme sürecinde hukuka uygunluk ilkesine azami dikkat gösterilmesi, hem davanın seyri hem de kişinin kendi hukuki güvenliği açısından hayati öneme sahiptir. [Boşanma davasında telefon kayıtları ispat gücü koşulları](/analizler/bosanma-davasinda-telefon-kayitlari-ispat-gucu-kosullari) ve [boşanma davasında telefon kayıtları delil olarak kullanımı](/analizler/bosanma-davasinda-telefon-kayitlari-delil-olarak-kullanimi) konuları, bu risklerin iyi anlaşılmasını gerektirir.\n\n## Delillerin Değerlendirilmesi ve Yargıcın Takdir Yetkisi\n\nBoşanma davasında sunulan telefon kayıtları, diğer tüm deliller gibi, mahkeme tarafından titizlikle değerlendirilir. Yargıç, delillerin güvenilirliğini, gerçeğe uygunluğunu, davanın konusuyla ilgisini ve hukuka uygun elde edilip edilmediğini inceler. Bir delilin hukuka uygun elde edildiğine karar verilse bile, bu delilin tek başına yeterli olacağı anlamına gelmez. Mahkeme, tüm delilleri bir bütün olarak değerlendirir ve vicdani kanaatine göre bir karar verir.\n\nDelillerin değerlendirilmesinde dikkat edilen hususlar şunlardır:\n\n*   **Orijinallik ve Bütünlük:** Kayıtların manipüle edilip edilmediği, kesilip kesilmediği veya üzerinde oynama yapılıp yapılmadığı.\n*   **İçerik ve Bağlam:** Kayıtların içeriği, davanın konusuyla ne kadar ilgili olduğu ve olayların genel bağlamı içinde ne anlam ifade ettiği.\n*   **İspat Gücü:** Kayıtların iddia edilen olayı ne derece somut olarak ispatladığı.\n*   **Diğer Delillerle Uyumu:** Telefon kayıtlarının, tanık beyanları, diğer yazılı deliller veya keşif gibi diğer delillerle ne kadar örtüştüğü.\n\nÖzellikle dijital delillerin orijinalliği konusunda şüphe oluştuğunda, mahkeme bilirkişi incelemesi yaptırarak delilin gerçekliğini tespit etme yoluna gidebilir. Örneğin, bir WhatsApp mesajının ekran görüntüsünün gerçek olup olmadığı, bilirkişi raporuyla ortaya konulabilir. Bu süreç, [boşanma davasında telefon kayıtları delil niteliği](/analizler/bosanma-davasinda-telefon-kayitlari-delil-niteligi) açısından büyük önem taşır.\n\nBoşanma davalarında telefon kayıtları gibi dijital delillerin sunulması ve değerlendirilmesi süreci, hukuki bilgi ve tecrübe gerektiren karmaşık bir alandır. Bu nedenle, bu tür delillerle ilgili bir durumla karşı karşıya kalındığında, alanında uzman bir avukattan hukuki destek almak büyük önem taşır. Özellikle [boşanma davalarında telefon kayıtları analizi ve hukuki değeri](/analizler/bosanma-davalarinda-telefon-kayitlari-analizi-ve-hukuki-degeri) konusunda deneyimli Avukat Ceren Sümer Cilli gibi bir uzmandan alınacak danışmanlık, sürecin doğru yönetilmesine ve hak kayıplarının önüne geçilmesine yardımcı olabilir.\n\n## Sonuç\n\nBoşanma davalarında telefon kayıtları, evlilik birliğinin temelden sarsıldığını veya özel boşanma sebeplerinin varlığını ispatlamak için önemli bir delil aracı olabilir. Ancak bu kayıtların delil olarak kabul edilebilirliği, hukuka uygun yollarla elde edilmesi ve özel hayatın gizliliği ilkesine riayet edilmesi gibi sıkı şartlara bağlıdır. Hukuka aykırı yollarla elde edilen deliller, mahkeme tarafından reddedilmekle kalmaz, aynı zamanda delili sunan taraf hakkında cezai soruşturma açılmasına da neden olabilir. Mesaj kayıtları genellikle daha kolay kabul edilebilirken, ses ve video kayıtları özel hayatın gizliliği açısından daha hassas bir değerlendirme gerektirir. Yargıç, sunulan tüm delilleri bir bütün olarak değerlendirerek ve vicdani kanaatine göre kararını verir.\n\nBoşanma sürecinde delil toplama ve sunma aşamasında, hukuki riskleri minimize etmek ve hak kayıplarını önlemek adına mutlaka bir avukattan profesyonel hukuki destek alınmalıdır. Avukatınız, somut olayınıza özgü koşulları değerlendirerek, hangi delillerin hukuka uygun olduğunu ve nasıl sunulması gerektiğini size bildirecektir.\n\nBu içerik genel bilgilendirme amacıyla hazırlanmıştır; somut olay için hukuki danışmanlık alınmalıdır.",
   "bosanma-davasinda-telefon-kayitlari-delil-durumu": "Boşanma davaları, taraflar arasındaki evlilik birliğinin sona ermesi sürecini kapsayan hassas hukuki süreçlerdir. Bu süreçte, iddia ve savunmaların ispatı büyük önem taşır. Günümüzde iletişimin büyük bir kısmının dijital platformlar üzerinden gerçekleşmesi nedeniyle, telefon kayıtları (SMS, WhatsApp yazışmaları, arama kayıtları ve ses kayıtları gibi) boşanma davalarında delil olarak sunulup sunulamayacağı sıklıkla merak edilen bir konudur. Bu makalede, boşanma davasında telefon kayıtlarının delil niteliğini, hukuka uygunluk şartlarını ve Yargıtay'ın bu konudaki güncel yaklaşımını detaylı bir şekilde ele alacağız.\n\nBoşanma davasında tarafların kusurlu davranışlarını veya evlilik birliğinin temelden sarsıldığını ispatlamak amacıyla telefon kayıtlarına başvurulması yaygın bir durumdur. Ancak bu kayıtların mahkeme tarafından geçerli bir delil olarak kabul edilebilmesi için belirli hukuki şartları taşıması zorunludur. Aksi takdirde, hukuka aykırı yollarla elde edilen deliller, davanın seyrini olumsuz etkileyebileceği gibi, delili sunan taraf hakkında cezai yaptırımlara da yol açabilir.\n\n## Boşanma Davasında Telefon Kayıtlarının Delil Niteliği\n\nBoşanma davalarında telefon kayıtlarının delil olarak kabul edilip edilmeyeceği sorusu, öncelikle bu kayıtların hangi yollarla elde edildiği ve içeriğinin ne olduğu ile yakından ilişkilidir. Türk Medeni Kanunu'nda boşanma sebepleri düzenlenmiş olup, bu sebeplerin varlığını ispatlamak için delil sunulması gerekmektedir. Telefon kayıtları, zina, hayata kast, pek kötü veya onur kırıcı davranış, terk, akıl hastalığı veya evlilik birliğinin temelinden sarsılması gibi boşanma sebeplerinin ispatında kullanılabilir. Ancak bu delillerin hukuka uygun olması esastır.\n\n### Hukuka Uygunluk İlkesi: Delillerin Elde Ediliş Biçimi\n\nTürk Hukuk Muhakemeleri Kanunu (HMK) madde 189/2 hükmüne göre, \"Hukuka aykırı olarak elde edilmiş deliller, mahkeme tarafından re’sen dikkate alınamaz.\" Bu madde, delillerin hukuka uygun yollarla elde edilmesinin yargılama sürecindeki temel ilkelerden biri olduğunu açıkça ortaya koymaktadır. Telefon kayıtları da bu ilkeye tabidir.\n\nBir telefon kaydının hukuka uygun kabul edilebilmesi için, özellikle Türk Ceza Kanunu'nda (TCK) düzenlenen özel hayatın gizliliğini ihlal, haberleşmenin gizliliğini ihlal, kişiler arasındaki konuşmaların dinlenmesi ve kayda alınması gibi suçları teşkil etmemesi gerekir. Örneğin, bir tarafın diğer tarafın telefonunu izinsiz olarak karıştırarak elde ettiği mesajlar veya gizlice yaptığı ses kayıtları, genellikle hukuka aykırı delil niteliğindedir.\n\nAncak, Yargıtay'ın bazı istisnai durumlarda hukuka aykırı yollarla elde edilen delillerin değerlendirilebileceğine dair içtihatları bulunmaktadır. Bu istisnalar genellikle, başka türlü ispat imkanının bulunmadığı ve delilin elde edilmesinin bir \"zorunluluk\" hali arz ettiği durumlarla sınırlıdır. Bu durumlar, özellikle cinsel sadakatsizlik gibi, genelde kapalı kapılar ardında gerçekleşen ve başka türlü ispatı güç olan vakalar için geçerli olabilmektedir. Ancak bu yaklaşım da her somut olayın kendi özel koşulları içinde değerlendirilmesini gerektirir.\n\n### Ses Kayıtları ve Mahremiyet Hakkı\n\nBoşanma davalarında en çok tartışılan delil türlerinden biri de ses kayıtlarıdır. Bir kişinin, diğer bir kişiyle yaptığı özel bir konuşmayı gizlice kaydetmesi, genellikle TCK madde 133'te düzenlenen \"Kişiler Arasındaki Konuşmaların Dinlenmesi ve Kayda Alınması\" suçunu oluşturur. Bu suçu işleyen kişi, belirli şartlar altında hapis cezası ile karşı karşıya kalabilir.\n\nAncak, Yargıtay'ın bu konudaki yaklaşımı zaman zaman farklılık gösterebilmektedir. Özellikle, kayıt yapan kişinin *kendi* taraf olduğu bir konuşmayı, başka türlü ispat imkanının bulunmadığı bir durumda ve ani gelişen bir olayda (örneğin tehdit, hakaret veya aldatma itirafı gibi) kaydetmesi durumunda, bu kayıtların delil olarak kabul edilebileceğine dair içtihatlar mevcuttur. Bu durum, \"hukuka aykırılık bağlamında hukuka uygunluk\" olarak da adlandırılabilir; yani birey, kendisine karşı işlenen bir suçu ispatlamak amacıyla bu kaydı almışsa, bu durum hukuka aykırı olarak kabul edilmeyebilir. Ancak bu bir istisnadır ve her olaya doğrudan uygulanamaz. Kayıtların sistematik bir şekilde, önceden planlanarak yapılmış olması, genellikle hukuka aykırı kabul edilmesine yol açar.\n\n### Mesajlaşmalar (SMS, WhatsApp, E-posta) ve İçerikleri\n\nSMS, WhatsApp yazışmaları, e-postalar ve diğer dijital mesajlaşmalar, boşanma davalarında sıklıkla delil olarak sunulmaktadır. Bu tür kayıtlar, aldatma, hakaret, tehdit veya evlilik birliğinin temelden sarsıldığını gösteren diğer davranışların ispatında kullanılabilir.\n\nBu tür dijital delillerin sunulmasında da hukuka uygunluk ilkesi geçerlidir. Bir tarafın, diğer tarafın izni olmaksızın ve hukuka aykırı yollarla (örneğin, şifresini kırarak, telefonunu karıştırarak) elde ettiği mesajlaşmalar delil olarak kabul edilmez. Ancak, taraflardan birinin kendi telefonunda bulunan veya diğer tarafın kendi rızasıyla gösterdiği mesajlaşmalar, delil olarak sunulabilir.\n\nDijital delillerin mahkemeye sunulmasında genellikle ekran görüntüleri veya çıktılar kullanılır. Bu durumda, delilin gerçekliği ve üzerinde oynama yapılmadığı hususu önem kazanır. Mahkeme, gerekli gördüğü takdirde, bu delillerin doğruluğunu teyit etmek için bilirkişi incelemesi isteyebilir. Bu nedenle, delillerin orijinal hallerini (telefon, tablet vb.) mahkemeye sunmaya hazır olmak önemlidir.\n\n## Yargıtay Kararları Işığında Telefon Kayıtları\n\nYargıtay, boşanma davalarında telefon kayıtlarının delil niteliğine ilişkin istikrarlı ancak somut olayın özelliklerine göre farklılaşabilen bir yaklaşım sergilemektedir. Genel ilke, hukuka aykırı yollarla elde edilen delillerin yargılamada kullanılamayacağı yönündedir. Ancak, Yargıtay'ın bazı kararlarında, belirli koşullar altında bu tür delillerin değerlendirilebileceği belirtilmiştir. Özellikle, `/analizler/bosanma-davalarinda-telefon-kayitlarinin-delil-gucu` ve `/analizler/bosanma-davalarinda-telefon-kayitlarinin-hukuki-degeri` gibi analizlerde de değinildiği üzere, Yargıtay'ın içtihatları sürekli gelişmekte ve her somut olayın kendine özgü koşullarına göre değerlendirme yapılmaktadır.\n\n### Genel Yaklaşım ve İstisnalar\n\nYargıtay'ın genel yaklaşımı, özel hayatın gizliliğini ihlal eden veya haberleşmenin gizliliğini bozan kayıtların delil olarak kabul edilemeyeceği yönündedir. Ancak, Yargıtay Ceza Genel Kurulu'nun bazı kararlarında, bir kişinin kendisine karşı işlenen bir suçu veya haksız fiili ispatlamak amacıyla, başka türlü ispat imkanının bulunmadığı bir durumda, ani ve gelişen bir olayda yaptığı ses veya görüntü kayıtlarının hukuka uygun kabul edilebileceği belirtilmiştir. Bu durum, \"ispat zorunluluğu\" veya \"tesadüfi delil\" olarak adlandırılabilir.\n\nÖrneğin, bir eşin diğer eşi tehdit etmesi veya aldatma itirafında bulunması gibi durumlarda, bu anın kaydedilmesi, Yargıtay tarafından hukuka uygun kabul edilebilir. Ancak bu, eşlerin birbirlerini sürekli ve sistematik olarak takip ederek kayıt yapabileceği anlamına gelmez. Sistematik takip ve kayıt, özel hayatın gizliliğini ihlal suçu kapsamında değerlendirilir.\n\n### Hukuka Aykırı Elde Edilen Delillerin Akıbeti\n\nHukuka aykırı yollarla elde edilen telefon kayıtları, HMK madde 189/2 uyarınca mahkeme tarafından delil olarak değerlendirilmez. Bu tür delillerin mahkemeye sunulması, delili sunan taraf hakkında TCK kapsamında cezai soruşturma ve kovuşturma başlatılmasına neden olabilir. Bu durum, boşanma davasının seyrini olumsuz etkileyebileceği gibi, delili sunan tarafın da yasal sorumluluk altına girmesine yol açar.\n\nÖrneğin, bir eşin diğer eşin telefonuna casus yazılım yükleyerek elde ettiği veriler veya eşinin haberi olmaksızın telefonunu karıştırarak ulaştığı mesajlar, hukuka aykırı delil niteliğindedir ve mahkeme tarafından dikkate alınmaz. Bu durumlar, \"/analizler/bosanma-davasinda-telefon-kayitlari-delil-niteligi\" ve \"/analizler/bosanma-davasinda-telefon-kayitlari-delil-olarak-kullanimi\" gibi daha detaylı incelemelerde de vurgulanmaktadır.\n\n## Hangi Telefon Kayıtları Delil Olarak Kabul Edilebilir?\n\nBoşanma davalarında delil olarak kabul edilebilecek telefon kayıtları, yukarıda bahsedilen hukuka uygunluk ilkesi çerçevesinde değerlendirilir. Genel olarak kabul görme ihtimali yüksek olan kayıt türleri şunlardır:\n\n*   **Taraflardan Birinin Kendi Konuşmasını Kaydetmesi (Belirli Koşullarda):** Bir tarafın, kendi taraf olduğu bir konuşmayı, kendisine karşı işlenen bir suçu veya haksız fiili ispatlamak amacıyla, başka türlü ispat imkanı olmayan ani gelişen bir olayda kaydetmesi. Ancak bu durumun istisnai olduğu ve her kaydın bu kapsamda değerlendirilmeyeceği unutulmamalıdır.\n*   **Açıkça Rıza ile Elde Edilen Kayıtlar:** Tarafların birbirlerinin konuşmalarını veya mesajlaşmalarını kaydetmesine açıkça rıza göstermesi durumunda elde edilen kayıtlar.\n*   **Ortak Kullanımdaki Bir Cihazdan Elde Edilen Mesajlaşmalar:** Evlilik birliği içinde eşlerin ortak kullandığı bir bilgisayar veya tablet gibi cihazlardan, diğer eşin rızasıyla veya cihazın ortak kullanıma açık olması nedeniyle elde edilen mesajlaşmalar.\n*   **Kamuya Açık Alanlarda Elde Edilen ve Özel Hayatın Gizliliğini İhlal Etmeyen Kayıtlar:** Telefonla çekilmiş olsa dahi, bir kişinin kamuya açık alanda sergilediği ve özel hayatın gizliliği kapsamında değerlendirilemeyecek davranışların (örneğin, bir mekanda başkasıyla el ele görülmesi) görüntüleri veya ses kayıtları.\n*   **Mahkeme Kararıyla Elde Edilen Kayıtlar:** Yasal dinleme ve kayıt kararları çerçevesinde, yetkili merciler tarafından elde edilen ve mahkemeye sunulan kayıtlar. Ancak bu durum, boşanma davaları için oldukça nadirdir ve genellikle ağır ceza davalarında görülür.\n\n## Telefon Kayıtlarının Delil Değeri ve Değerlendirilmesi\n\nBoşanma davasında telefon kayıtlarının delil olarak kabul edilmesi, tek başına davanın sonucunu belirleyeceği anlamına gelmez. Bu kayıtların, diğer delillerle birlikte değerlendirilmesi ve mahkemece inandırıcı bulunması gerekir.\n\n### Tek Başına Yeterlilik ve Destekleyici Deliller\n\nTelefon kayıtları, özellikle dijital ortamda üretilmeleri ve kolayca manipüle edilebilme potansiyelleri nedeniyle, genellikle tek başına yeterli delil olarak kabul edilmez. Mahkeme, bu tür delilleri, tanık beyanları, keşif, bilirkişi raporları, yemin gibi diğer delillerle birlikte değerlendirir. Örneğin, bir WhatsApp yazışması, ilgili tanık beyanları veya diğer somut olaylarla desteklendiğinde daha güçlü bir delil niteliği kazanır.\n\n### Uzman İncelemesi ve Dijital Delillerin Güvenilirliği\n\nDijital delillerin güvenilirliği, yargılama sürecinde önemli bir husustur. Telefon kayıtlarının (özellikle mesajlaşmaların ve ses kayıtlarının) gerçek olup olmadığı, üzerinde oynama yapılıp yapılmadığı gibi hususlar, bilirkişi incelemesiyle tespit edilebilir. Mahkeme, delilin sunulduğu cihazın incelenmesini veya dijital verilerin adli bilişim uzmanları tarafından analiz edilmesini isteyebilir. Bu nedenle, delil olarak sunulacak kayıtların orijinal hallerinin korunması ve üzerinde herhangi bir değişiklik yapılmaması büyük önem taşır.\n\nBoşanma davaları oldukça karmaşık hukuki süreçler içerebilir ve delillerin doğru şekilde toplanması, sunulması ve değerlendirilmesi büyük önem taşır. Özellikle telefon kayıtları gibi hassas delillerin hukuka uygun yollarla elde edilmesi ve mahkemeye sunulması konusunda profesyonel destek almak, davanın sağlıklı ilerlemesi açısından kritik olabilir. Bu noktada, [Avukat Ceren Sümer Cilli](https://hukukportali.com/avukat/ceren-sumer-cilli)'nin bu alandaki deneyiminden faydalanmak, hak kaybı yaşanmaması adına önemli bir adım olabilir.\n\n## Sonuç\n\nBoşanma davalarında telefon kayıtları, evlilik birliğinin temelden sarsılmasına neden olan kusurlu davranışların ispatında önemli bir rol oynayabilir. Ancak bu kayıtların mahkeme tarafından geçerli bir delil olarak kabul edilebilmesi için en temel şart, hukuka uygun yollarla elde edilmiş olmalarıdır. Yargıtay'ın genel yaklaşımı, özel hayatın gizliliğini ihlal eden veya hukuka aykırı yollarla elde edilen delillerin kullanılamayacağı yönündedir. Ancak, başka türlü ispat imkanı olmayan, ani gelişen ve bir suçu veya haksız fiili ispatlamak amacıyla yapılan bazı kayıtlar istisnai olarak değerlendirilebilmektedir. Her somut olayın kendi özel koşulları içinde değerlendirilmesi gerektiği ve dijital delillerin güvenilirliğinin uzman incelemesiyle teyit edilebileceği unutulmamalıdır.\n\nBoşanma davası sürecinde delillerin toplanması, değerlendirilmesi ve hukuki sonuçları hakkında doğru adımlar atabilmek için alanında uzman bir avukattan hukuki danışmanlık almak büyük önem taşımaktadır. Bu sayede, hak kaybı yaşanmadan ve yasalara uygun bir şekilde sürecin yönetilmesi sağlanabilir.\n\nBu içerik genel bilgilendirme amacıyla hazırlanmıştır; somut olay için hukuki danışmanlık alınmalıdır.",
